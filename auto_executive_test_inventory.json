@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:32:24.110016+00:00",
+  "updated_at": "2026-11-29T01:29:38.635049+00:00",
   "count": 84,
   "vehicles": [
     {
@@ -1160,18 +1160,18 @@
     },
     {
       "id": "ae-6155",
-      "title": "2025 Toyota Camry",
+      "title": "2025 Toyota Camry SE Hybrid",
       "year": 2025,
       "make": "Toyota",
-      "model": "Camry",
+      "model": "Camry SE Hybrid",
       "mileage": 19107,
       "category": "Sedans",
       "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6155/5652f39c43fc-84.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6155/e9c6e84e62b1-83.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6155/0fb80865e752-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6155/cdb3237b5ff5-77.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6155/0cbbf6ee28cd-81.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6155/18b75bc64345-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6155/4e67a70c33b9-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6155/863ade568620-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6155/019b5ae11ff2-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6155/cf70610d6c07-88.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
