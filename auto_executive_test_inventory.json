@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T07:34:06.212989+00:00",
-  "count": 84,
+  "updated_at": "2026-11-30T19:33:33.575142+00:00",
+  "count": 83,
   "vehicles": [
     {
       "id": "ae-6224",
@@ -776,23 +776,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6050/7bb9fabd939a-75.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6050/c070e63f312c-77.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6050/2e9f6b9622e7-83.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6205",
-      "title": "2015 Jeep Grand Cherokee Overland",
-      "year": 2015,
-      "make": "Jeep",
-      "model": "Grand Cherokee Overland",
-      "mileage": 114032,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6205/9b7d92810145-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6205/58f7b8d695e3-84.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6205/79939240b033-83.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6205/060211001e7e-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6205/d84b392481d4-83.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
