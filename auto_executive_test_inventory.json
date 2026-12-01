@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T01:52:14.304440+00:00",
-  "count": 83,
+  "updated_at": "2026-12-01T20:25:20.922330+00:00",
+  "count": 84,
   "vehicles": [
     {
       "id": "ae-6224",
@@ -50,6 +50,20 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6128/db7375dce393-86.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6128/a56a88553442-79.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6128/f249b45b9b2f-82.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6230",
+      "title": "2018 Audi A4 Allroad 2.0T Premium Plus Quattro",
+      "year": 2018,
+      "make": "Audi",
+      "model": "A4 Allroad 2.0T Premium Plus Quattro",
+      "mileage": 70177,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6230/eab3167c0f2f-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6230/27dcab350fb7-81.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
