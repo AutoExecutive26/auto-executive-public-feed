@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T20:25:20.922330+00:00",
-  "count": 84,
+  "updated_at": "2026-12-02T14:18:50.696078+00:00",
+  "count": 83,
   "vehicles": [
     {
       "id": "ae-6224",
@@ -317,23 +317,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6039/8347d3145713-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6039/e1c6b6aeae67-82.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6039/f2b27c1a5cb0-85.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-5935",
-      "title": "2019 Chevrolet Equinox",
-      "year": 2019,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "mileage": 79633,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5935/c03bf80cc50d-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5935/95ad63266c21-81.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5935/4dea20f9e362-84.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5935/c098b5506815-83.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5935/b408e462ed84-75.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
