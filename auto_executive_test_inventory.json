@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:18:50.696078+00:00",
+  "updated_at": "2026-12-02T20:18:23.705042+00:00",
   "count": 83,
   "vehicles": [
     {
@@ -241,7 +241,7 @@
       "year": 2010,
       "make": "Cadillac",
       "model": "SRX",
-      "mileage": 72947,
+      "mileage": 73011,
       "category": "SUVs",
       "photos": [
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6129/2ec1acab1634-82.jpg",
