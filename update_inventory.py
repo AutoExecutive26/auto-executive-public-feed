@@ -99,7 +99,17 @@ PHOTO_CACHE = Path("photo_cache.json")        # remembers photos already rejecte
 BLOCKLIST_FILE = Path("photo_blocklist.txt")  # photos you never want shown
 DELAY_SECONDS = 0.6        # pause between requests, to be polite to the source
 # Words that must never appear in titles on your site (case-insensitive)
-BANNED_WORDS = ["sunshine auto", "sunshine"]
+BANNED_WORDS = ["sunshine auto", "sunshine", "pinellas auto brokers",
+                "pinellas auto", "pinellas", "carsforsale"]
+
+# ---- Second source: Pinellas Auto Brokers (used with permission) -----------
+ENABLE_PINELLAS = True
+PAB_BASE = "https://pinellasautobrokers.com"
+PAB_LIST_URL = PAB_BASE + "/inventory"
+PAB_PREFIX = "pab-"        # ids / photo folders for this source
+PAB_MIN = 20               # fewer cars than this = treat the source as down
+PAB_MAX_PAGES = 12
+# -----------------------------------------------------------------------------
 # -----------------------------------------------------------------------------
 
 HEADERS = {
@@ -706,6 +716,169 @@ def dump_debug(source_id, html):
         print(f"      {item}")
 
 
+# ---- Pinellas Auto Brokers source -------------------------------------------
+PAB_PAGE_PATTERNS = ["?page={n}", "?pg={n}", "?pageNumber={n}", "?PageNumber={n}",
+                     "?p={n}", "?currentpage={n}", "/page/{n}"]
+
+
+def fetch_once(session, url):
+    try:
+        r = session.get(url, headers=HEADERS, timeout=30)
+        return r.text if r.status_code == 200 else None
+    except requests.RequestException:
+        return None
+
+
+def pab_parse_list(html):
+    """Return {source_id: {url, title, mileage, style}} for one list page."""
+    soup = BeautifulSoup(html, "html.parser")
+    found = {}
+    for card in soup.select("li.vehicle-snapshot"):
+        a = card.select_one(".vehicle-snapshot__title a")
+        if not a or not a.get("href"):
+            continue
+        m = re.search(r"/details/[^/]+/(\d+)", a["href"])
+        if not m:
+            continue
+        mileage = None
+        for item in card.select(".vehicle-snapshot__main-info-item"):
+            label = item.select_one(".vehicle-snapshot__label")
+            value = item.select_one(".vehicle-snapshot__main-info")
+            if label and value and "mileage" in label.get_text().lower():
+                digits = re.sub(r"[^\d]", "", value.get_text())
+                if digits and 0 < int(digits) < 999999:
+                    mileage = int(digits)
+        style = card.select_one(".vehicle-snapshot__style")
+        found[m.group(1)] = {
+            "url": urljoin(PAB_BASE + "/", a["href"]),
+            "title": " ".join(a.get_text(" ", strip=True).split()),
+            "mileage": mileage,
+            "style": " ".join(style.get_text(" ", strip=True).split()) if style else "",
+        }
+    return found
+
+
+def pab_list_all(session):
+    html = fetch(session, PAB_LIST_URL)
+    if not html:
+        return {}
+    cars = pab_parse_list(html)
+    print(f"Pinellas list page 1: {len(cars)} cars")
+    if not cars:
+        return cars
+    text = BeautifulSoup(html, "html.parser").get_text(" ", strip=True)
+    total = re.search(r"of\s+([\d,]+)\s+(?:results|vehicles|cars)?", text, re.I)
+    for pattern in PAB_PAGE_PATTERNS:
+        time.sleep(DELAY_SECONDS)
+        html2 = fetch_once(session, PAB_LIST_URL + pattern.format(n=2))
+        more = pab_parse_list(html2) if html2 else {}
+        new = {k: v for k, v in more.items() if k not in cars}
+        if not new:
+            continue
+        print(f"Pinellas paging works with '{pattern}'")
+        cars.update(new)
+        for n in range(3, PAB_MAX_PAGES + 1):
+            time.sleep(DELAY_SECONDS)
+            h = fetch_once(session, PAB_LIST_URL + pattern.format(n=n))
+            more = pab_parse_list(h) if h else {}
+            new = {k: v for k, v in more.items() if k not in cars}
+            if not new:
+                break
+            cars.update(new)
+        break
+    else:
+        print("WARNING: could not find the next-page link pattern; only page 1 loaded.")
+        i = html.lower().find("pagination")
+        if i >= 0:
+            print("DEBUG pagination html:", html[max(0, i - 200): i + 1200])
+    print(f"Pinellas total cars found: {len(cars)}")
+    return cars
+
+
+def pab_photos(session, url):
+    """Full-size photo links from a car's detail page, in page order."""
+    html = fetch(session, url)
+    if not html:
+        return []
+    urls = re.findall(r'https?://cdn\d*\.carsforsale\.com/[0-9a-f]{20,}/(?:800x600|1024x768|640x480)/[^"\'\s)<>]+?\.jpe?g', html, re.I)
+    seen, ordered = set(), []
+    for u in urls:
+        key = u.split("/")[3]
+        if key not in seen:
+            seen.add(key)
+            ordered.append(u)
+    if not ordered:      # fall back to the list-size pictures
+        for u in re.findall(r'https?://cdn\d*\.carsforsale\.com/[0-9a-f]{20,}/480x360/[^"\'\s)<>]+?\.jpe?g', html, re.I):
+            key = u.split("/")[3]
+            if key not in seen:
+                seen.add(key)
+                ordered.append(u)
+    return ordered
+
+
+def pab_category(year, make, model, title, style):
+    cat = categorize(year, make, model, title)
+    if cat != "Sedans":
+        return cat
+    st = style.lower()
+    if "suv" in st or "sport utility" in st:
+        return "SUVs"
+    if any(w in st for w in ("truck", "pickup", "crew cab", "extended cab")):
+        return "Trucks"
+    if "van" in st:
+        return "Vans"
+    return "Sedans"
+
+
+def build_pinellas(session):
+    """Return a list of vehicles, or None if the source could not be read."""
+    print("\n=== Second source ===")
+    try:
+        cars = pab_list_all(session)
+    except Exception as exc:                      # never let this break the run
+        print(f"WARNING: second source failed: {exc}")
+        return None
+    if len(cars) < PAB_MIN:
+        print(f"WARNING: only {len(cars)} cars from the second source "
+              f"(need {PAB_MIN}). Keeping the previous ones.")
+        return None
+    out = []
+    for index, (source_id, info) in enumerate(cars.items(), start=1):
+        time.sleep(DELAY_SECONDS)
+        title = clean_title(info["title"])
+        if not re.match(r"^(19|20)\d{2}\s+\S+", title):
+            print(f"[P{index}/{len(cars)}] SKIPPED {title!r} (no year)")
+            continue
+        car_id = PAB_PREFIX + source_id
+        year, make, model = split_title(title)
+        source_photos = pab_photos(session, info["url"])
+        photos = save_photos(session, car_id, source_photos)
+        out.append({
+            "id": car_id,
+            "title": title,
+            "year": year,
+            "make": make,
+            "model": model,
+            "mileage": info["mileage"],
+            "category": pab_category(year, make, model, title, info["style"]),
+            "photos": photos,
+            "pricing_label": "CALL FOR PRICING",
+        })
+        print(f"[P{index}/{len(cars)}] {title} | found {len(source_photos)}, "
+              f"saved {len(photos)} photos | miles: {info['mileage']}")
+    return out
+
+
+def previous_pinellas():
+    """Cars from the last good feed, used if the second source is down."""
+    try:
+        with open(OUTPUT, encoding="utf-8") as f:
+            old = json.load(f).get("vehicles", [])
+    except (OSError, ValueError):
+        return []
+    return [v for v in old if str(v.get("id", "")).startswith(PAB_PREFIX)]
+
+
 def main():
     session = requests.Session()
 
@@ -719,7 +892,7 @@ def main():
     print(f"Found {len(cars)} car links on the list page.")
     if Image is None:
         print("NOTE: Pillow is not installed, so photos will not be resized.")
-    print("Script version: 13 (blurred scenery)")
+    print("Script version: 14 (two sources)")
     print("Car detector:", "ON" if YOLO is not None else "OFF (not installed)")
     load_photo_lists()
     if BACKGROUND_STYLE != "none" and (
@@ -782,6 +955,14 @@ def main():
             + (" | FALLBACK PHOTO" if is_fallback else "")
         )
 
+    sunshine_count = len(vehicles)
+    if ENABLE_PINELLAS:
+        extra = build_pinellas(session)
+        if extra is None:
+            extra = previous_pinellas()
+            print(f"Second source: kept {len(extra)} cars from the previous feed.")
+        vehicles.extend(extra)
+
     save_rejected()
     if REJECT_COUNTS:
         print("\nWhy photos were skipped this run:")
@@ -790,9 +971,9 @@ def main():
     with_photos = sum(1 for v in vehicles if v["photos"])
     print(f"\nBuilt {len(vehicles)} vehicles, {with_photos} with photos.")
 
-    if len(vehicles) < MIN_EXPECTED:
+    if sunshine_count < MIN_EXPECTED:
         print(
-            f"ERROR: only {len(vehicles)} cars (expected at least {MIN_EXPECTED}). "
+            f"ERROR: only {sunshine_count} cars (expected at least {MIN_EXPECTED}). "
             "Feed left unchanged."
         )
         sys.exit(1)
@@ -806,7 +987,8 @@ def main():
 
     # Final safety check: nothing in the feed may mention the source site.
     feed_text = json.dumps(vehicles).lower()
-    if "sunshineauto" in feed_text or "sunshine auto" in feed_text:
+    if any(w in feed_text for w in ("sunshineauto", "sunshine auto",
+                                    "pinellasauto", "pinellas auto", "carsforsale")):
         print("ERROR: source dealer name found in the feed. Feed left unchanged.")
         sys.exit(1)
 
