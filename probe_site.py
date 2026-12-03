@@ -1,43 +1,63 @@
-# Reusable read-only probe. Reads the site address from the SITE env var
-# and prints what the site is built like. It changes nothing.
-import os, re, requests
+# Read-only deep probe of one dealer inventory page. Changes nothing.
+import os, re, json, requests
 from bs4 import BeautifulSoup
 
 BASE = os.environ.get("SITE", "").strip().rstrip("/")
 if not BASE.startswith("http"):
     BASE = "https://" + BASE
 H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
-PATHS = ["", "/inventory", "/inventory/", "/used-inventory", "/vehicles", "/cars",
-         "/search", "/used-cars", "/robots.txt", "/sitemap.xml", "/feed", "/inventory.json"]
 
 def get(u):
     try:
-        return requests.get(u, headers=H, timeout=30)
+        return requests.get(u, headers=H, timeout=40)
     except Exception as e:
-        print("  ERROR", e); return None
+        print("ERROR", u, e); return None
 
-print("Probing", BASE)
-for p in PATHS:
-    url = BASE + p
-    r = get(url)
-    if r is None: continue
-    print(f"\n=== {url} -> {r.status_code}, {len(r.text)} chars")
-    if r.status_code != 200: continue
-    t = r.text
-    if p == "/robots.txt":
-        print(t[:800]); continue
-    if p == "/sitemap.xml":
-        print(re.findall(r"<loc>(.*?)</loc>", t)[:15]); continue
-    soup = BeautifulSoup(t, "html.parser")
-    print("  title:", soup.title.string.strip()[:100] if soup.title and soup.title.string else None)
-    gen = soup.find("meta", {"name": "generator"})
-    print("  generator:", gen.get("content") if gen else None)
-    low = t.lower()
-    for k in ["dealer.com","dealeron","dealerinspire","carsforsale","dealercenter","wordpress","squarespace","wix","shopify","autotrader","homenet","vauto","cloudflare"]:
-        if k in low: print("  hint:", k)
-    links = {a["href"] for a in soup.find_all("a", href=True)
-             if re.search(r"/(vehicle|inventory|used|detail|vdp)/", a["href"])}
-    print("  vehicle-like links:", len(links), sorted(links)[:8])
-    imgs = re.findall(r'https?://[^"\')\s]+\.(?:jpg|jpeg|png|webp)', t)
-    print("  image urls:", len(imgs), imgs[:4])
-    print("  JSON-LD:", "application/ld+json" in low)
+r = get(BASE + "/inventory")
+print("inventory ->", r.status_code if r else None)
+t = r.text
+soup = BeautifulSoup(t, "html.parser")
+
+print("\n--- result count text ---")
+for m in re.findall(r"Results?\s*[\d,]+\s*-\s*[\d,]+\s*of\s*[\d,]+", t)[:2]:
+    print(m)
+
+print("\n--- JSON-LD blocks ---")
+lds = soup.find_all("script", {"type": "application/ld+json"})
+print("count:", len(lds))
+for s in lds[:3]:
+    print((s.string or "")[:1500]); print("...")
+
+print("\n--- detail links ---")
+det = []
+for a in soup.find_all("a", href=True):
+    if "/details/" in a["href"] or "/vehicle" in a["href"]:
+        det.append(a["href"])
+det = list(dict.fromkeys(det))
+print("unique detail links:", len(det), det[:6])
+
+print("\n--- pagination links ---")
+pg = [a["href"] for a in soup.find_all("a", href=True) if re.search(r"page=|/page/|[?&]p=", a["href"])]
+print(list(dict.fromkeys(pg))[:10])
+
+print("\n--- one vehicle block (HTML) ---")
+i = t.find("/details/")
+if i > 0:
+    print(t[max(0, i-1200): i+2200])
+
+print("\n--- vehicle photo urls on listing ---")
+imgs = [u for u in re.findall(r'https?://[^"\')\s]+\.(?:jpg|jpeg|png|webp)', t) if "480x360" in u or "/images/" not in u]
+print(len(imgs), imgs[:6])
+
+if det:
+    d = BASE + det[0] if det[0].startswith("/") else det[0]
+    r2 = get(d)
+    print("\n=== detail page", d, "->", r2.status_code if r2 else None)
+    if r2:
+        t2 = r2.text
+        s2 = BeautifulSoup(t2, "html.parser")
+        print("title:", s2.title.string.strip()[:120] if s2.title and s2.title.string else None)
+        photos = list(dict.fromkeys(re.findall(r'https?://cdn\d*\.carsforsale\.com/[^"\')\s]+\.(?:jpg|jpeg)', t2)))
+        print("photo urls on detail:", len(photos), photos[:8])
+        for s in s2.find_all("script", {"type": "application/ld+json"})[:2]:
+            print((s.string or "")[:1200])
