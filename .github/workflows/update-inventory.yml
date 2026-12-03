@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
 
@@ -47,5 +47,15 @@ jobs:
             echo "No changes to commit"
           else
             git commit -m "Update inventory"
-            git push
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase -X theirs origin main || git rebase --abort
+              if git push; then
+                echo "Pushed on attempt $attempt"
+                exit 0
+              fi
+              echo "Push failed (attempt $attempt), retrying..."
+              sleep 5
+            done
+            echo "ERROR: could not push after 5 attempts"
+            exit 1
           fi
