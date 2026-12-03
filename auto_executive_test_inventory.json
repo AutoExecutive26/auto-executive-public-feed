@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-02T20:18:23.705042+00:00",
-  "count": 83,
+  "updated_at": "2026-12-03T19:53:44.080035+00:00",
+  "count": 184,
   "vehicles": [
+    {
+      "id": "pab-124630311",
+      "title": "2009 Acura MDX SH-AWD",
+      "year": 2009,
+      "make": "Acura",
+      "model": "MDX SH-AWD",
+      "mileage": 250000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124630311/b57e1424329c-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124630311/031ae224eb34-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124630311/5ed1b0dbff9f-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124630311/2b1dd31b4b89-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124630311/a51e2d923c7d-86.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
     {
       "id": "ae-6224",
       "title": "2006 Acura RL SH-AWD w/Navigation 3.5L",
@@ -119,6 +136,40 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-127919987",
+      "title": "2006 BMW X3 3.0i",
+      "year": 2006,
+      "make": "BMW",
+      "model": "X3 3.0i",
+      "mileage": 149000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127919987/98f75d67d9ca-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127919987/dee97a2ce8c3-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127919987/fc5b45fc4a0f-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127919987/ea7386f49b91-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127919987/5f1590844615-82.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-127808308",
+      "title": "2007 BMW X3 3.0si",
+      "year": 2007,
+      "make": "BMW",
+      "model": "X3 3.0si",
+      "mileage": 220000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127808308/9548ed874a9e-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127808308/065856f01b76-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127808308/146a7edb9730-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127808308/dffb99abf55b-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127808308/9e4cbe80bc7d-85.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6044",
       "title": "2014 BMW X5",
       "year": 2014,
@@ -136,6 +187,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-133057139",
+      "title": "2012 Buick Enclave Premium",
+      "year": 2012,
+      "make": "Buick",
+      "model": "Enclave Premium",
+      "mileage": 189000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/ad613d03704f-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/23c8bdd2f8e6-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/9c2534b18460-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/ac807d740fdb-76.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/85d6d3f532bd-76.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6204",
       "title": "2007 Cadillac CTS",
       "year": 2007,
@@ -149,6 +217,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6204/c672fd146bb1-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6204/5fe8a0cf70a9-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6204/086652ff0ede-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-132664021",
+      "title": "2013 Cadillac CTS 3.0L Luxury",
+      "year": 2013,
+      "make": "Cadillac",
+      "model": "CTS 3.0L Luxury",
+      "mileage": 140000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132664021/449e6aff28c7-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132664021/25aea5b30590-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132664021/7ddee2eefa2c-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132664021/330535dec602-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132664021/03b6b0e72c05-87.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -253,6 +338,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-130723875",
+      "title": "2007 Cadillac SRX V6",
+      "year": 2007,
+      "make": "Cadillac",
+      "model": "SRX V6",
+      "mileage": 138000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130723875/087cbae16a04-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130723875/1101e83348b5-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130723875/c72497799463-75.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130723875/b128d9d7abe4-76.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130723875/965c02353fe9-80.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6212",
       "title": "2019 Cadillac XTS Premium Luxury AWD",
       "year": 2019,
@@ -267,6 +369,34 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6212/a1a69cec194f-84.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6212/008491719b96-85.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-125292330",
+      "title": "2012 Chevrolet Captiva Sport LT",
+      "year": 2012,
+      "make": "Chevrolet",
+      "model": "Captiva Sport LT",
+      "mileage": 149000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125292330/8c857c3f508e-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125292330/57a19fa27d0f-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125292330/01c45d44f72b-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125292330/858e5ad39f64-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125292330/a7c908fbea05-77.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133407901",
+      "title": "2002 Chevrolet Cavalier",
+      "year": 2002,
+      "make": "Chevrolet",
+      "model": "Cavalier",
+      "mileage": 98000,
+      "category": "Sedans",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -304,6 +434,17 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-133482658",
+      "title": "2010 Chevrolet Cobalt LT",
+      "year": 2010,
+      "make": "Chevrolet",
+      "model": "Cobalt LT",
+      "mileage": 90000,
+      "category": "Sedans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6039",
       "title": "2000 Chevrolet Corvette",
       "year": 2000,
@@ -317,6 +458,49 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6039/8347d3145713-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6039/e1c6b6aeae67-82.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6039/f2b27c1a5cb0-85.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-131751089",
+      "title": "2012 Chevrolet Cruze LT",
+      "year": 2012,
+      "make": "Chevrolet",
+      "model": "Cruze LT",
+      "mileage": 140000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131751089/4f12f3a988f3-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131751089/d5903a6ec184-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131751089/8b5644ad293f-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131751089/54dc49514d8f-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131751089/2861b703f923-81.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-130652191",
+      "title": "2012 Chevrolet Cruze LT",
+      "year": 2012,
+      "make": "Chevrolet",
+      "model": "Cruze LT",
+      "mileage": 150000,
+      "category": "Sedans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-132175544",
+      "title": "2012 Chevrolet Equinox LT",
+      "year": 2012,
+      "make": "Chevrolet",
+      "model": "Equinox LT",
+      "mileage": 200000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132175544/649354953b4a-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132175544/6ced863faff7-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132175544/d04d1fc099fd-72.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -355,6 +539,40 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-127708891",
+      "title": "2011 Chevrolet Impala LT",
+      "year": 2011,
+      "make": "Chevrolet",
+      "model": "Impala LT",
+      "mileage": 158000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127708891/a9359efe2baf-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127708891/89c63fbe9303-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127708891/5998bf3d14c9-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127708891/4a0bc36de921-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127708891/b345fe3cf62b-85.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133833654",
+      "title": "2007 Chevrolet Impala LTZ",
+      "year": 2007,
+      "make": "Chevrolet",
+      "model": "Impala LTZ",
+      "mileage": 149000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133833654/e5a84ad1ccbf-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133833654/5b1da3db916c-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133833654/45ea8de0ffc8-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133833654/efdeffeb2b83-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133833654/0aaec67ae66a-82.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-3610",
       "title": "1997 Chevrolet Impala Wagon – Classic Project / LS Swap Candidate",
       "year": 1997,
@@ -382,6 +600,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6020/d3af5ec44a2c-79.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6020/d0ef8034e3ac-87.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6020/ec9122f3c891-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133998502",
+      "title": "2006 Chevrolet Malibu Maxx LT",
+      "year": 2006,
+      "make": "Chevrolet",
+      "model": "Malibu Maxx LT",
+      "mileage": 180000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998502/7257f632b699-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998502/cdf40e11360e-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998502/52e3b6da71bd-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998502/82e9af97e56c-76.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998502/735602ed57ca-70.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -471,6 +706,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-124392764",
+      "title": "2014 Chevrolet Sonic LT Auto",
+      "year": 2014,
+      "make": "Chevrolet",
+      "model": "Sonic LT Auto",
+      "mileage": 170000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124392764/3631e2c247df-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124392764/b1b9de1d5f3c-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124392764/05744ae0f600-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124392764/825b955a2a89-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124392764/2cba23c0b984-85.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6225",
       "title": "2014 Chevrolet Spark LT Hatchback",
       "year": 2014,
@@ -485,6 +737,28 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6225/4e00dac5d4ab-86.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6225/1db3b53a3076-88.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133469160",
+      "title": "2008 Chevrolet Tahoe LTZ",
+      "year": 2008,
+      "make": "Chevrolet",
+      "model": "Tahoe LTZ",
+      "mileage": 299000,
+      "category": "SUVs",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-129122019",
+      "title": "2008 Chevrolet Uplander LT",
+      "year": 2008,
+      "make": "Chevrolet",
+      "model": "Uplander LT",
+      "mileage": 149000,
+      "category": "Vans",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -519,6 +793,34 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5951/71317271c66a-78.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5951/710662906310-79.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-120336498",
+      "title": "2005 Chrysler PT Cruiser Touring",
+      "year": 2005,
+      "make": "Chrysler",
+      "model": "PT Cruiser Touring",
+      "mileage": 185000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120336498/74bdea1d52b4-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120336498/61e332b58541-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120336498/1d13c5e3274d-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120336498/c6e7fe71a76b-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120336498/151ff7a7456f-78.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-134189910",
+      "title": "2016 Chrysler Town and Country Touring",
+      "year": 2016,
+      "make": "Chrysler",
+      "model": "Town and Country Touring",
+      "mileage": 180000,
+      "category": "Vans",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -590,6 +892,130 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-123004538",
+      "title": "2010 Ford Edge Limited",
+      "year": 2010,
+      "make": "Ford",
+      "model": "Edge Limited",
+      "mileage": 269000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123004538/6b5f72471fc7-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123004538/f73435f18ce9-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123004538/125344718fb0-74.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123004538/03da7aeb69ee-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123004538/e93c347ff03a-78.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-125121741",
+      "title": "2008 Ford Edge SEL",
+      "year": 2008,
+      "make": "Ford",
+      "model": "Edge SEL",
+      "mileage": 180000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125121741/847081ed675d-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125121741/f0d036dbff27-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125121741/0dbc0a84fafa-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125121741/17441c1cad0e-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125121741/5de44d7673ea-75.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-117569346",
+      "title": "2008 Ford Edge SEL",
+      "year": 2008,
+      "make": "Ford",
+      "model": "Edge SEL",
+      "mileage": 190000,
+      "category": "Sedans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-125403200",
+      "title": "2011 Ford Edge SEL",
+      "year": 2011,
+      "make": "Ford",
+      "model": "Edge SEL",
+      "mileage": 197000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125403200/1ebdd922fd10-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125403200/931b6a3b7e0d-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125403200/024068506c48-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125403200/5e34789dc8c3-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125403200/fbb8be499e5a-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-123489059",
+      "title": "2016 Ford Escape SE",
+      "year": 2016,
+      "make": "Ford",
+      "model": "Escape SE",
+      "mileage": null,
+      "category": "SUVs",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-125068020",
+      "title": "2012 Ford Explorer Limited",
+      "year": 2012,
+      "make": "Ford",
+      "model": "Explorer Limited",
+      "mileage": 297000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125068020/14f435e3ccf7-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125068020/8c95a103c3f3-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125068020/9f96e39d33d8-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125068020/7c936370cb11-74.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125068020/d1b693d0f65b-77.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-126070088",
+      "title": "2007 Ford Explorer XLT",
+      "year": 2007,
+      "make": "Ford",
+      "model": "Explorer XLT",
+      "mileage": 210000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/877220a7d4b6-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/180af96a64fb-77.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/71132ba17bfd-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/c9e9a9c6eb6c-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/8acc36f73ed7-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-131757852",
+      "title": "2005 Ford F-150 XLT",
+      "year": 2005,
+      "make": "Ford",
+      "model": "F-150 XLT",
+      "mileage": 230000,
+      "category": "Trucks",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131757852/8fff430229a2-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131757852/f22dcea3fdb5-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131757852/9bbe2eb21c9f-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131757852/f99a501a47fa-67.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131757852/2758373d600a-67.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6170",
       "title": "2003 Ford F150",
       "year": 2003,
@@ -641,6 +1067,33 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-131448611",
+      "title": "2007 Ford Five Hundred Limited",
+      "year": 2007,
+      "make": "Ford",
+      "model": "Five Hundred Limited",
+      "mileage": null,
+      "category": "Sedans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-129347003",
+      "title": "2006 Ford Five Hundred SEL",
+      "year": 2006,
+      "make": "Ford",
+      "model": "Five Hundred SEL",
+      "mileage": 269000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129347003/aefae0c5fd53-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129347003/00034cdbc300-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129347003/c1d56ed16537-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129347003/8d80f7f3fbc2-88.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-5418",
       "title": "2019 Ford Flex",
       "year": 2019,
@@ -654,6 +1107,40 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5418/59b93890b96f-86.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5418/f0685d90b4db-79.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5418/6275e602256e-80.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-134129206",
+      "title": "2012 Ford Focus Titanium",
+      "year": 2012,
+      "make": "Ford",
+      "model": "Focus Titanium",
+      "mileage": 170000,
+      "category": "Trucks",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134129206/5e38ef6b1330-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134129206/3b5d38117aeb-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134129206/7822f33be286-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134129206/68c9666a6f51-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134129206/ce3412d07c61-88.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-115217032",
+      "title": "2005 Ford Taurus SE",
+      "year": 2005,
+      "make": "Ford",
+      "model": "Taurus SE",
+      "mileage": 116000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115217032/27808c3d69bc-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115217032/d4df60f4f121-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115217032/456679567eab-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115217032/f33f48570668-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115217032/1b92a99fdf61-85.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -692,6 +1179,113 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-130645413",
+      "title": "2015 GMC Terrain SLE-1",
+      "year": 2015,
+      "make": "GMC",
+      "model": "Terrain SLE-1",
+      "mileage": 189000,
+      "category": "SUVs",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-132144371",
+      "title": "2001 Honda Accord EX V6",
+      "year": 2001,
+      "make": "Honda",
+      "model": "Accord EX V6",
+      "mileage": 219000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132144371/c941be63deba-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132144371/ef8b58ac1222-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132144371/77f9cd5d8dce-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132144371/1fe9d52983e9-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132144371/4ae5ad142e00-79.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-130661420",
+      "title": "2013 Honda Accord EX-L V6 w/Navi",
+      "year": 2013,
+      "make": "Honda",
+      "model": "Accord EX-L V6 w/Navi",
+      "mileage": 259000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130661420/8570fd8ad2a9-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130661420/fb6d237da20e-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130661420/2ffc0184ac3b-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130661420/1339f46fdde2-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130661420/6a8031849ce4-88.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-125770773",
+      "title": "2005 Honda Accord LX",
+      "year": 2005,
+      "make": "Honda",
+      "model": "Accord LX",
+      "mileage": 270000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125770773/1b731e881ea3-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125770773/39f4553464b2-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125770773/8eb93d9ef2d0-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125770773/515f0c8a6bd2-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125770773/401913c02694-66.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133469677",
+      "title": "2002 Honda Civic LX",
+      "year": 2002,
+      "make": "Honda",
+      "model": "Civic LX",
+      "mileage": 190000,
+      "category": "Sedans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-126264853",
+      "title": "2005 Honda Civic LX",
+      "year": 2005,
+      "make": "Honda",
+      "model": "Civic LX",
+      "mileage": 189000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126264853/b8f6e8b5550e-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126264853/0dd956dc04ea-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126264853/ba0174f178b0-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126264853/2e4bcc525872-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126264853/696d2c159541-77.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-125767081",
+      "title": "2003 Honda CR-V EX",
+      "year": 2003,
+      "make": "Honda",
+      "model": "CR-V EX",
+      "mileage": 310000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125767081/26318cf2179e-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125767081/cf877d485706-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125767081/07beec16f353-75.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125767081/2fdbde7a1c79-67.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125767081/63c27c50df5e-61.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6086",
       "title": "2002 Honda CR-V LX 2.4L",
       "year": 2002,
@@ -706,6 +1300,124 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6086/67d64f797e42-88.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6086/2dfb010e5ce3-83.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-130313084",
+      "title": "2006 Honda Element EX-P",
+      "year": 2006,
+      "make": "Honda",
+      "model": "Element EX-P",
+      "mileage": 260000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130313084/6a0922102222-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130313084/1b2fd5bfc87e-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130313084/83ea3a9541b2-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130313084/1dbe26f36640-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130313084/427b8dd1131f-83.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-124765692",
+      "title": "2007 Honda Odyssey EX-L",
+      "year": 2007,
+      "make": "Honda",
+      "model": "Odyssey EX-L",
+      "mileage": 369000,
+      "category": "Vans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124765692/1235e5a210e0-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124765692/4a843e5dae53-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124765692/ea4f7c095990-77.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124765692/974e6047dcb3-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124765692/a8e3902d4d38-71.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-130185031",
+      "title": "2007 Honda Odyssey EX-L",
+      "year": 2007,
+      "make": "Honda",
+      "model": "Odyssey EX-L",
+      "mileage": 169000,
+      "category": "Vans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-134193481",
+      "title": "2009 Honda Odyssey Touring",
+      "year": 2009,
+      "make": "Honda",
+      "model": "Odyssey Touring",
+      "mileage": 165000,
+      "category": "Vans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-126363081",
+      "title": "2004 Honda Pilot EX-L",
+      "year": 2004,
+      "make": "Honda",
+      "model": "Pilot EX-L",
+      "mileage": 340000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126363081/e3ef82be3db3-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126363081/b1b964173e7c-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126363081/e90a561279d3-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126363081/08ee42574eb5-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126363081/bd198409707f-88.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-127801652",
+      "title": "2013 Hyundai Elantra GT",
+      "year": 2013,
+      "make": "Hyundai",
+      "model": "Elantra GT",
+      "mileage": 170000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127801652/ff9d6c3fead2-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127801652/383d92fc5f00-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127801652/08b147fed3e2-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127801652/587aeb663159-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127801652/21350fab5fc4-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-120959662",
+      "title": "2007 Hyundai Elantra Limited",
+      "year": 2007,
+      "make": "Hyundai",
+      "model": "Elantra Limited",
+      "mileage": 290000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120959662/851498b94270-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120959662/b555efe728dd-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120959662/d0400e65859c-73.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120959662/bba7373aec8f-66.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120959662/fc785f82b4fb-65.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133523865",
+      "title": "2010 Hyundai Genesis 3.8L V6",
+      "year": 2010,
+      "make": "Hyundai",
+      "model": "Genesis 3.8L V6",
+      "mileage": 105000,
+      "category": "Sedans",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -726,6 +1438,34 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-130618412",
+      "title": "2011 Hyundai Sonata GLS",
+      "year": 2011,
+      "make": "Hyundai",
+      "model": "Sonata GLS",
+      "mileage": 198000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130618412/c3babc63bc29-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130618412/d5003ad27451-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130618412/afd6603c1c05-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130618412/880f751e47ec-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130618412/376854804988-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-130072449",
+      "title": "2011 Hyundai Sonata GLS",
+      "year": 2011,
+      "make": "Hyundai",
+      "model": "Sonata GLS",
+      "mileage": 220000,
+      "category": "Sedans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6180",
       "title": "2019 Infiniti QX80",
       "year": 2019,
@@ -739,6 +1479,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6180/4701df3df8c5-86.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6180/0de138aab103-81.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6180/c8ebe5e9935e-85.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-132169578",
+      "title": "2005 Isuzu Ascender LS 5 Passenger",
+      "year": 2005,
+      "make": "Isuzu",
+      "model": "Ascender LS 5 Passenger",
+      "mileage": 189000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132169578/db8e6910f46a-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132169578/a3ca2a015518-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132169578/b2406a0fa6e4-75.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132169578/db5886493d37-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132169578/ebda710476d8-79.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -760,6 +1517,17 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-129250405",
+      "title": "2014 Jeep Compass Latitude",
+      "year": 2014,
+      "make": "Jeep",
+      "model": "Compass Latitude",
+      "mileage": 179000,
+      "category": "SUVs",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6050",
       "title": "2022 Jeep Grand Cherokee L",
       "year": 2022,
@@ -773,6 +1541,130 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6050/7bb9fabd939a-75.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6050/c070e63f312c-77.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6050/2e9f6b9622e7-83.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-123229622",
+      "title": "2012 Jeep Grand Cherokee Laredo",
+      "year": 2012,
+      "make": "Jeep",
+      "model": "Grand Cherokee Laredo",
+      "mileage": 240000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123229622/4d7f9b7bbbfc-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123229622/da6c29492a98-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123229622/1c3eefcbb218-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123229622/b85bf04464e5-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123229622/382e7f3c6abf-82.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-129285399",
+      "title": "2012 Jeep Liberty Latitude",
+      "year": 2012,
+      "make": "Jeep",
+      "model": "Liberty Latitude",
+      "mileage": 189000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129285399/d94d83d6a99c-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129285399/b0d9d8ef3b9f-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129285399/f4c235fae946-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129285399/fe6132dcb04f-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129285399/c62f019deb4a-86.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-123947972",
+      "title": "2007 Jeep Liberty Sport",
+      "year": 2007,
+      "make": "Jeep",
+      "model": "Liberty Sport",
+      "mileage": 115000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123947972/7e0513dbfd3d-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123947972/ef9c3f2da955-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123947972/c5c0d1b24043-76.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123947972/cf3fd3ed6f77-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123947972/d1903a621569-83.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-127502303",
+      "title": "2010 Jeep Liberty Sport",
+      "year": 2010,
+      "make": "Jeep",
+      "model": "Liberty Sport",
+      "mileage": 235000,
+      "category": "SUVs",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-118662706",
+      "title": "2007 Jeep Patriot Limited",
+      "year": 2007,
+      "make": "Jeep",
+      "model": "Patriot Limited",
+      "mileage": 120000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118662706/0d7d2e884430-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118662706/c2b99796f585-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118662706/e250ef17dbe1-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118662706/3de54b07d53d-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118662706/cae300bbef0f-85.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-122694778",
+      "title": "2007 Jeep Patriot Limited",
+      "year": 2007,
+      "make": "Jeep",
+      "model": "Patriot Limited",
+      "mileage": 126000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/0e47d38ad354-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/c68903b9de5a-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/d4eecf98c77e-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/cf082862146e-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/a17c6c353d5e-86.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133858515",
+      "title": "2009 Jeep Patriot Sport",
+      "year": 2009,
+      "make": "Jeep",
+      "model": "Patriot Sport",
+      "mileage": 140000,
+      "category": "SUVs",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-123647319",
+      "title": "2015 Jeep Patriot Sport",
+      "year": 2015,
+      "make": "Jeep",
+      "model": "Patriot Sport",
+      "mileage": 179000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123647319/67034c03ac01-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123647319/267404adbb99-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123647319/643aa8e7c001-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123647319/d1a9125b8dff-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-123647319/8b5a7164d2f3-83.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -794,6 +1686,102 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-126854797",
+      "title": "2010 Kia Forte EX",
+      "year": 2010,
+      "make": "Kia",
+      "model": "Forte EX",
+      "mileage": 219000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126854797/d4f6cca8e72d-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126854797/66c723349113-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126854797/7ea5dee9bb03-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126854797/ae7d5ffaf588-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126854797/9e92c97f39fe-81.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-132730261",
+      "title": "2013 Kia Optima Hybrid EX",
+      "year": 2013,
+      "make": "Kia",
+      "model": "Optima Hybrid EX",
+      "mileage": 109000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132730261/103193cc92b9-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132730261/e1e5800325a6-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132730261/e56fe2590f6a-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132730261/6e9f49f6c904-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132730261/d4f9e9981d86-82.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-120249160",
+      "title": "2010 Kia Rio LX",
+      "year": 2010,
+      "make": "Kia",
+      "model": "Rio LX",
+      "mileage": 90000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120249160/71b7651090e0-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120249160/52ab4995ed0b-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120249160/73ae48c84954-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120249160/aabd0b962608-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120249160/f4bd3a4e8450-89.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133770849",
+      "title": "2012 Kia Sedona LX",
+      "year": 2012,
+      "make": "Kia",
+      "model": "Sedona LX",
+      "mileage": 170000,
+      "category": "Vans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-132265034",
+      "title": "2012 Kia Sorento LX",
+      "year": 2012,
+      "make": "Kia",
+      "model": "Sorento LX",
+      "mileage": 165000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132265034/5b6f73279cf9-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132265034/4e122985cf2d-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132265034/4462e7a37d24-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132265034/7f214b1016ce-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132265034/9802795e04cb-74.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-124201845",
+      "title": "2012 Kia Sorento LX",
+      "year": 2012,
+      "make": "Kia",
+      "model": "Sorento LX",
+      "mileage": 187000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124201845/dc10c9419c72-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124201845/4597c7a3abbc-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124201845/8912524ba624-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124201845/030bf0dd8688-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124201845/decff94b8fc8-87.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6186",
       "title": "2010 Kia Soul",
       "year": 2010,
@@ -802,6 +1790,23 @@
       "mileage": 93621,
       "category": "SUVs",
       "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-132242918",
+      "title": "2015 Kia Soul",
+      "year": 2015,
+      "make": "Kia",
+      "model": "Soul",
+      "mileage": 175000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242918/a2bea9ba9fdb-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242918/21c90fd6a461-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242918/cd77e0bc21c8-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242918/f0810144f93a-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242918/261aa7437996-83.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -907,6 +1912,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-132562398",
+      "title": "2008 Mazda MAZDA3 i Sport",
+      "year": 2008,
+      "make": "Mazda",
+      "model": "MAZDA3 i Sport",
+      "mileage": 160000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/8ebd5f65944b-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/075824382a77-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/bdb60e4d6129-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/c41271be5d53-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/b42a5efa9556-88.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6195",
       "title": "2017 Mazda Mazda6",
       "year": 2017,
@@ -937,6 +1959,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5975/615aeaf80078-87.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5975/77dde3f14939-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5975/910e0bc54eab-86.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-124503501",
+      "title": "2006 Mercedes-Benz E-Class E 350 4MATIC",
+      "year": 2006,
+      "make": "Mercedes-Benz",
+      "model": "E-Class E 350 4MATIC",
+      "mileage": 130000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124503501/613278ce9ac7-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124503501/deac92e2559a-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124503501/88dcfef67f4b-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124503501/fe61c3a0d748-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124503501/ba62cf689f07-87.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1009,6 +2048,141 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-130184929",
+      "title": "2009 Mitsubishi Eclipse GS",
+      "year": 2009,
+      "make": "Mitsubishi",
+      "model": "Eclipse GS",
+      "mileage": 198000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130184929/2fd98b02097f-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130184929/148ddf391b13-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130184929/679cf82373ad-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130184929/f07a0c229820-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130184929/cd215c35b74a-88.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-121320048",
+      "title": "2011 Mitsubishi Outlander Sport SE",
+      "year": 2011,
+      "make": "Mitsubishi",
+      "model": "Outlander Sport SE",
+      "mileage": 179000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-121320048/eb4fcb35ac89-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-121320048/8f30d3f2b62a-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-121320048/728d451b094c-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-121320048/7856090edbc3-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-121320048/0aa96796a603-85.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-126553735",
+      "title": "2002 Nissan Altima 2.5 SL",
+      "year": 2002,
+      "make": "Nissan",
+      "model": "Altima 2.5 SL",
+      "mileage": 149000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126553735/0e7ab87a9fdf-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126553735/036507d23cb9-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126553735/fcf929ef5b26-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126553735/728a2592326b-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126553735/8c3c0dc9ca10-71.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-130254326",
+      "title": "2013 Nissan Altima 2.5 SL",
+      "year": 2013,
+      "make": "Nissan",
+      "model": "Altima 2.5 SL",
+      "mileage": 159000,
+      "category": "Sedans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-118987776",
+      "title": "2011 Nissan Juke S",
+      "year": 2011,
+      "make": "Nissan",
+      "model": "Juke S",
+      "mileage": 149000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118987776/c3bb8914f18d-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118987776/41907e086cbc-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118987776/921ff4d339b2-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118987776/e65b09d1c993-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118987776/8673426f6fb8-86.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-132242761",
+      "title": "2009 Nissan Maxima 3.5 SV",
+      "year": 2009,
+      "make": "Nissan",
+      "model": "Maxima 3.5 SV",
+      "mileage": 190000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242761/ee4586e490cb-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242761/91f5f8ba3965-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242761/edd824e2cdba-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242761/ca01f8e75583-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242761/022cbcdbe009-79.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-116067161",
+      "title": "2007 Nissan Murano SL",
+      "year": 2007,
+      "make": "Nissan",
+      "model": "Murano SL",
+      "mileage": 188000,
+      "category": "SUVs",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-122759654",
+      "title": "2005 Nissan Pathfinder LE",
+      "year": 2005,
+      "make": "Nissan",
+      "model": "Pathfinder LE",
+      "mileage": 259000,
+      "category": "SUVs",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-114690515",
+      "title": "2005 Nissan Pathfinder SE Off Road",
+      "year": 2005,
+      "make": "Nissan",
+      "model": "Pathfinder SE Off Road",
+      "mileage": 140000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-114690515/1c28f6050551-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-114690515/1da0040e463f-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-114690515/bf3a018bec90-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-114690515/00db7b093d21-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-114690515/56acf3eb0bad-86.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-5993",
       "title": "2018 Nissan Rogue",
       "year": 2018,
@@ -1022,6 +2196,85 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5993/fe8834ad2c17-87.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5993/f79b67ebf7d6-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5993/a72bcebb121e-83.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-124201095",
+      "title": "2010 Nissan Rogue SL",
+      "year": 2010,
+      "make": "Nissan",
+      "model": "Rogue SL",
+      "mileage": 158000,
+      "category": "SUVs",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-122697389",
+      "title": "2012 Nissan Rogue SV w/SL Package",
+      "year": 2012,
+      "make": "Nissan",
+      "model": "Rogue SV w/SL Package",
+      "mileage": 138000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122697389/59a5feb7affb-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122697389/5bc7b3c5fb01-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122697389/15d721c80a67-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122697389/9b13c964dce2-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122697389/e25049eef462-82.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-115215612",
+      "title": "2014 Nissan Versa 1.6 SV",
+      "year": 2014,
+      "make": "Nissan",
+      "model": "Versa 1.6 SV",
+      "mileage": 160000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115215612/09d98177e5f5-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115215612/c4915afc958b-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115215612/3f1bb80447ac-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115215612/1af788dc9179-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115215612/0fdf73576a78-83.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-126607580",
+      "title": "2007 Nissan Versa 1.8 SL",
+      "year": 2007,
+      "make": "Nissan",
+      "model": "Versa 1.8 SL",
+      "mileage": 129000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126607580/b43e2885f246-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126607580/727ef451a143-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126607580/0f6c5f9d6b92-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126607580/3b5152eff9b9-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126607580/8b49b9e2c87f-79.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-130066137",
+      "title": "2007 Nissan Versa 1.8 SL",
+      "year": 2007,
+      "make": "Nissan",
+      "model": "Versa 1.8 SL",
+      "mileage": 169000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130066137/8e4233b0d539-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130066137/86419464185b-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130066137/5ad01a5a8cce-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130066137/e31328993210-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130066137/252845f46fb3-85.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1111,6 +2364,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-129040525",
+      "title": "2006 Saturn Vue",
+      "year": 2006,
+      "make": "Saturn",
+      "model": "Vue",
+      "mileage": 190000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129040525/29425febb374-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129040525/31fc36df674a-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129040525/99fae3273394-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129040525/8f4f5905f686-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129040525/ef838c1db62e-76.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6158",
       "title": "2008 Scion tC",
       "year": 2008,
@@ -1119,6 +2389,57 @@
       "mileage": 118671,
       "category": "Sports & Classics",
       "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133872137",
+      "title": "2002 Subaru Forester S",
+      "year": 2002,
+      "make": "Subaru",
+      "model": "Forester S",
+      "mileage": 160000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133872137/b3410fbb5a6e-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133872137/28f1a34d0977-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133872137/1574bcdb50c1-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133872137/e3e7b62ec94c-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133872137/dfe493f61765-88.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-124410188",
+      "title": "2005 Subaru Outback 2.5i",
+      "year": 2005,
+      "make": "Subaru",
+      "model": "Outback 2.5i",
+      "mileage": 178000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124410188/bfbcca4b36c9-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124410188/77cf0e25d41d-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124410188/f52c30125cc2-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124410188/107719555b8f-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-124410188/ff0adcb1a2c6-75.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-125996016",
+      "title": "2007 Suzuki SX4 Crossover",
+      "year": 2007,
+      "make": "Suzuki",
+      "model": "SX4 Crossover",
+      "mileage": 169000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125996016/a4d16183b6dc-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125996016/6283280d4487-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125996016/df8e9845e3a4-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125996016/4d36fac14d5e-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125996016/f3e9daa10bcf-88.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -1135,6 +2456,40 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6051/98b101c79f34-83.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6051/ac2ae605c38c-86.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6051/e5232970a5ac-85.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133101531",
+      "title": "2006 Toyota Camry LE",
+      "year": 2006,
+      "make": "Toyota",
+      "model": "Camry LE",
+      "mileage": 220000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133101531/1106e461854d-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133101531/3ec840f75efa-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133101531/320309395889-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133101531/79d55f334347-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133101531/bfcb5b70e404-66.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-130691335",
+      "title": "2011 Toyota Camry SE",
+      "year": 2011,
+      "make": "Toyota",
+      "model": "Camry SE",
+      "mileage": 289000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130691335/f474dd077c1a-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130691335/aee240daa326-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130691335/4d299aba1370-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130691335/34bd01836b79-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130691335/bb02bfb3bb07-73.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1224,6 +2579,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-128733685",
+      "title": "2001 Toyota Highlander",
+      "year": 2001,
+      "make": "Toyota",
+      "model": "Highlander",
+      "mileage": 220000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-128733685/d446bc9a38df-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-128733685/53ca086b2d3c-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-128733685/423e1b17bf36-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-128733685/e92273e3477e-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-128733685/253479cf119f-79.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-5712",
       "title": "2017 Toyota Prius",
       "year": 2017,
@@ -1237,6 +2609,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5712/a2808aeb103a-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5712/0aeb5ef48a20-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5712/b29c9853bb38-78.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-125523532",
+      "title": "2007 Toyota Prius Touring",
+      "year": 2007,
+      "make": "Toyota",
+      "model": "Prius Touring",
+      "mileage": 319000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125523532/db36764f0d43-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125523532/ebed8edeabc7-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125523532/73c29b95b91e-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125523532/4a8d12887ba0-71.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125523532/498682cc0e73-71.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1255,6 +2644,17 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5763/94fa5cf0d7fc-76.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5763/1695dfafdf2c-81.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-131343757",
+      "title": "2001 Toyota Sequoia Limited",
+      "year": 2001,
+      "make": "Toyota",
+      "model": "Sequoia Limited",
+      "mileage": 270000,
+      "category": "SUVs",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -1320,6 +2720,74 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-129652096",
+      "title": "2008 Toyota Yaris",
+      "year": 2008,
+      "make": "Toyota",
+      "model": "Yaris",
+      "mileage": 270000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129652096/4571b92f5c0d-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129652096/e81e9422a47d-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129652096/1bec7b961df4-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129652096/d1191f848257-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129652096/15211dfe1fd3-87.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-126256769",
+      "title": "2009 Volkswagen Eos Lux",
+      "year": 2009,
+      "make": "Volkswagen",
+      "model": "Eos Lux",
+      "mileage": 149000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126256769/968221240580-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126256769/afa88a1a90c8-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126256769/e9aa17b25d40-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126256769/35fe0c36e7c2-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126256769/2907f1e71203-89.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133179890",
+      "title": "2004 Volkswagen Golf GLS",
+      "year": 2004,
+      "make": "Volkswagen",
+      "model": "Golf GLS",
+      "mileage": 149000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133179890/5515e3484c1f-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133179890/762c75deca1a-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133179890/d1ada4cb4b8c-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133179890/855237828432-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133179890/393c1cb3c277-81.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-122698678",
+      "title": "2012 Volkswagen Jetta GLI Autobahn Pzev",
+      "year": 2012,
+      "make": "Volkswagen",
+      "model": "Jetta GLI Autobahn Pzev",
+      "mileage": 129000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122698678/628a495269b8-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122698678/9f17c67a784b-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122698678/08677528c419-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122698678/8a492e4cf6da-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122698678/febbb08348fe-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6084",
       "title": "2017 Volkswagen Passat",
       "year": 2017,
@@ -1333,6 +2801,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6084/634a2e7183d1-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6084/eb2da0964890-87.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6084/478471ae465e-78.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133998477",
+      "title": "2008 Volkswagen Passat Lux",
+      "year": 2008,
+      "make": "Volkswagen",
+      "model": "Passat Lux",
+      "mileage": 158000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998477/cf82cc66d57a-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998477/5ed3b049a286-77.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998477/2bd33e82a2e8-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998477/e1908fae0018-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998477/26b7913cca10-86.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1354,6 +2839,51 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-131347199",
+      "title": "2012 Volkswagen Passat SE",
+      "year": 2012,
+      "make": "Volkswagen",
+      "model": "Passat SE",
+      "mileage": 170000,
+      "category": "Sedans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-125814557",
+      "title": "2010 Volkswagen Tiguan S",
+      "year": 2010,
+      "make": "Volkswagen",
+      "model": "Tiguan S",
+      "mileage": 169000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125814557/11c6f6a2c122-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125814557/1633e187253c-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125814557/40b9dd3e2643-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125814557/5b002e6dd12d-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125814557/6c6e4303435c-81.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-128224208",
+      "title": "2009 Volkswagen Touareg 2 VR6 FSI",
+      "year": 2009,
+      "make": "Volkswagen",
+      "model": "Touareg 2 VR6 FSI",
+      "mileage": 149000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-128224208/28734f884346-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-128224208/92f02f8bbd83-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-128224208/725938575d91-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-128224208/e890b13b5102-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-128224208/85cc5cb07554-82.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-3958",
       "title": "1984 Volkswagen Vanagon Passenger Van – 1.9L",
       "year": 1984,
@@ -1366,6 +2896,40 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3958/81db15b0953a-84.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3958/7ddfd9baccc4-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3958/7b2c86919846-81.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-130723841",
+      "title": "2010 Volvo XC60 T6 R-Design",
+      "year": 2010,
+      "make": "Volvo",
+      "model": "XC60 T6 R-Design",
+      "mileage": 180000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130723841/a799941e817a-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130723841/01f6c0f353f0-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130723841/4aad0da4fad3-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130723841/f7f9729529e8-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130723841/b1fe86356cd3-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-133853846",
+      "title": "2009 Volvo XC90 3.2",
+      "year": 2009,
+      "make": "Volvo",
+      "model": "XC90 3.2",
+      "mileage": 150000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133853846/4c704c61b798-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133853846/4f370da90d89-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133853846/f8eab0486d10-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133853846/efe1210cfe8e-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133853846/81fba0222abf-80.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
