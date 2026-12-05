@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T19:21:27.310630+00:00",
-  "count": 184,
+  "updated_at": "2026-12-05T02:01:43.636860+00:00",
+  "count": 186,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -1131,7 +1131,7 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "pab-115217032",
+      "id": "pab-134495061",
       "title": "2005 Ford Taurus SE",
       "year": 2005,
       "make": "Ford",
@@ -1139,11 +1139,11 @@
       "mileage": 116000,
       "category": "Sedans",
       "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115217032/27808c3d69bc-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115217032/d4df60f4f121-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115217032/456679567eab-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115217032/f33f48570668-79.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-115217032/1b92a99fdf61-85.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134495061/d38c9a31d6fb-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134495061/0c5c2387d46e-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134495061/b3891f05ef97-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134495061/7d8118e75cf7-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134495061/cbb9de3c0412-85.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1227,7 +1227,7 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "pab-125770773",
+      "id": "pab-134496026",
       "title": "2005 Honda Accord LX",
       "year": 2005,
       "make": "Honda",
@@ -1235,11 +1235,10 @@
       "mileage": 270000,
       "category": "Sedans",
       "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125770773/1b731e881ea3-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125770773/39f4553464b2-83.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125770773/8eb93d9ef2d0-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125770773/515f0c8a6bd2-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125770773/401913c02694-66.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134496026/391a539061cc-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134496026/fecd26fa18a3-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134496026/07563f0919d6-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134496026/c7339a88189d-82.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1728,7 +1727,7 @@
       "year": 2010,
       "make": "Kia",
       "model": "Rio LX",
-      "mileage": 90000,
+      "mileage": 160000,
       "category": "Sedans",
       "photos": [
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-120249160/71b7651090e0-87.jpg",
@@ -2147,6 +2146,17 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-134495603",
+      "title": "2007 Nissan Murano SL",
+      "year": 2007,
+      "make": "Nissan",
+      "model": "Murano SL",
+      "mileage": 170000,
+      "category": "SUVs",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "pab-116067161",
       "title": "2007 Nissan Murano SL",
       "year": 2007,
@@ -2183,6 +2193,17 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-114690515/00db7b093d21-86.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-114690515/56acf3eb0bad-86.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-134496068",
+      "title": "2007 Nissan Quest 3.5 S",
+      "year": 2007,
+      "make": "Nissan",
+      "model": "Quest 3.5 S",
+      "mileage": 198000,
+      "category": "Vans",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
