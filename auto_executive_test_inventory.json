@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T02:01:43.636860+00:00",
-  "count": 186,
+  "updated_at": "2026-12-06T01:29:49.308211+00:00",
+  "count": 191,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -371,6 +371,19 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6212/75036e32b909-81.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6212/a1a69cec194f-84.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6212/008491719b96-85.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6235",
+      "title": "2015 Chevrolet Camaro LT Convertible – Red Hot & Ready for the Road!",
+      "year": 2015,
+      "make": "Chevrolet",
+      "model": "Camaro LT Convertible – Red Hot & Ready for the Road!",
+      "mileage": 78211,
+      "category": "Sports & Classics",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/dc0f0357f092-84.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -832,7 +845,7 @@
       "year": 2005,
       "make": "Dodge",
       "model": "Grand Caravan",
-      "mileage": 59090,
+      "mileage": 59136,
       "category": "Vans",
       "photos": [
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6049/cc062d7ddf9b-88.jpg",
@@ -1378,6 +1391,19 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "ae-6236",
+      "title": "2009 Hummer H3T",
+      "year": 2009,
+      "make": "Hummer",
+      "model": "H3T",
+      "mileage": 171577,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6236/309be3b53983-83.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "pab-127801652",
       "title": "2013 Hyundai Elantra GT",
       "year": 2013,
@@ -1473,7 +1499,7 @@
       "year": 2019,
       "make": "Infiniti",
       "model": "QX80",
-      "mileage": 148273,
+      "mileage": 148293,
       "category": "SUVs",
       "photos": [
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6180/271381d55bff-83.jpg",
@@ -2501,6 +2527,19 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "ae-6234",
+      "title": "2016 Toyota Camry LE – One Owner – Only 87K Miles!",
+      "year": 2016,
+      "make": "Toyota",
+      "model": "Camry LE – One Owner – Only 87K Miles!",
+      "mileage": 87471,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6234/e1e3961a33ee-82.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "pab-130691335",
       "title": "2011 Toyota Camry SE",
       "year": 2011,
@@ -2682,6 +2721,19 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "ae-6237",
+      "title": "2016 Toyota Sienna",
+      "year": 2016,
+      "make": "Toyota",
+      "model": "Sienna",
+      "mileage": 140913,
+      "category": "Vans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6237/386b703063df-81.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6215",
       "title": "2016 Toyota Sienna SE Premium 8 Passenger",
       "year": 2016,
@@ -2757,6 +2809,19 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129652096/1bec7b961df4-82.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129652096/d1191f848257-88.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129652096/15211dfe1fd3-87.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6232",
+      "title": "2019 Volkswagen Atlas",
+      "year": 2019,
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "mileage": 122271,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/7b1c3fd4a4ff-82.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
