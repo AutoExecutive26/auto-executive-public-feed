@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T08:16:49.697505+00:00",
-  "count": 191,
+  "updated_at": "2026-12-07T19:49:57.623760+00:00",
+  "count": 190,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -376,10 +376,10 @@
     },
     {
       "id": "ae-6235",
-      "title": "2015 Chevrolet Camaro LT Convertible – Red Hot & Ready for the Road!",
+      "title": "2015 Chevrolet Camaro LT Convertible\\",
       "year": 2015,
       "make": "Chevrolet",
-      "model": "Camaro LT Convertible – Red Hot & Ready for the Road!",
+      "model": "Camaro LT Convertible\\",
       "mileage": 78211,
       "category": "Sports & Classics",
       "photos": [
@@ -870,23 +870,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5998/cc5bbf2cd242-81.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5998/435b80c0b1fc-81.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5998/45ce05023bb7-84.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6022",
-      "title": "2017 Fiat 124 Spider",
-      "year": 2017,
-      "make": "Fiat",
-      "model": "124 Spider",
-      "mileage": 51585,
-      "category": "Sports & Classics",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6022/42c5eeaac778-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6022/25cd02cdac65-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6022/f91782a58eb7-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6022/1cb517c36926-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6022/230135ab7899-89.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -2722,10 +2705,10 @@
     },
     {
       "id": "ae-6237",
-      "title": "2016 Toyota Sienna",
+      "title": "2016 Toyota Sienna LE 8-Passenger – Florida Vehicle – Excellent Service History!",
       "year": 2016,
       "make": "Toyota",
-      "model": "Sienna",
+      "model": "Sienna LE 8-Passenger – Florida Vehicle – Excellent Service History!",
       "mileage": 140913,
       "category": "Vans",
       "photos": [
