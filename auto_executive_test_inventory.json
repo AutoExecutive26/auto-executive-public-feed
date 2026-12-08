@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T01:51:04.613109+00:00",
-  "count": 191,
+  "updated_at": "2026-12-08T08:04:20.521886+00:00",
+  "count": 196,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -84,6 +84,32 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6230/620a3d45cc85-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6230/e1a05358d149-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6230/77ee80a87ba0-89.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6242",
+      "title": "2018 Audi A5",
+      "year": 2018,
+      "make": "Audi",
+      "model": "A5",
+      "mileage": 76764,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6242/1ce177af0296-83.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6241",
+      "title": "2019 Audi Q7",
+      "year": 2019,
+      "make": "Audi",
+      "model": "Q7",
+      "mileage": 112191,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6241/9b7e3df0df6f-86.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -684,6 +710,19 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6098/b4b82ddd925c-88.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6098/11aca4801e4b-88.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6098/57f53895eb08-75.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6240",
+      "title": "2013 Chevrolet Silverado 1500",
+      "year": 2013,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "mileage": 66311,
+      "category": "Trucks",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6240/066ea50b2483-86.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -2070,6 +2109,19 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "ae-6239",
+      "title": "2001 Mercury Grand Marquis",
+      "year": 2001,
+      "make": "Mercury",
+      "model": "Grand Marquis",
+      "mileage": 39377,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6239/f5b0f71f80df-78.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "pab-130184929",
       "title": "2009 Mitsubishi Eclipse GS",
       "year": 2009,
@@ -2979,6 +3031,19 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3958/81db15b0953a-84.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3958/7ddfd9baccc4-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3958/7b2c86919846-81.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6238",
+      "title": "2019 Volvo XC60",
+      "year": 2019,
+      "make": "Volvo",
+      "model": "XC60",
+      "mileage": 94967,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6238/d60a5295f100-85.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
