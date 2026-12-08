@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T08:04:20.521886+00:00",
-  "count": 196,
+  "updated_at": "2026-12-08T19:52:26.370875+00:00",
+  "count": 197,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -1434,6 +1434,17 @@
       "photos": [
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6236/309be3b53983-83.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-134616311",
+      "title": "2011 Hyundai Elantra GLS",
+      "year": 2011,
+      "make": "Hyundai",
+      "model": "Elantra GLS",
+      "mileage": 189000,
+      "category": "Sedans",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
