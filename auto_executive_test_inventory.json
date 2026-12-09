@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:52:26.370875+00:00",
+  "updated_at": "2026-12-09T01:59:29.545440+00:00",
   "count": 197,
   "vehicles": [
     {
@@ -101,19 +101,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "ae-6241",
-      "title": "2019 Audi Q7",
-      "year": 2019,
-      "make": "Audi",
-      "model": "Q7",
-      "mileage": 112191,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6241/9b7e3df0df6f-86.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-6088",
       "title": "2021 Audi Q7 3.0T Quattro AWD Luxury SUV",
       "year": 2021,
@@ -127,6 +114,19 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6088/8690621a431d-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6088/96a61224378b-77.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6088/be5072ae153b-79.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6241",
+      "title": "2019 Audi Q7 Premium Plus 3.0T quattro",
+      "year": 2019,
+      "make": "Audi",
+      "model": "Q7 Premium Plus 3.0T quattro",
+      "mileage": 112191,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6241/9b7e3df0df6f-86.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
