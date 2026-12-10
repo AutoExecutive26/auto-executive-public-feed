@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T02:21:54.604361+00:00",
-  "count": 186,
+  "updated_at": "2026-12-10T20:05:14.793254+00:00",
+  "count": 185,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -127,23 +127,6 @@
       "category": "SUVs",
       "photos": [
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6241/9b7e3df0df6f-86.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6043",
-      "title": "2020 Audi SQ5",
-      "year": 2020,
-      "make": "Audi",
-      "model": "SQ5",
-      "mileage": 88479,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6043/060de9e61868-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6043/47b284b12cee-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6043/478fe9e019b6-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6043/7bd7dbf8189f-83.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6043/b61cf31d1386-87.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -2721,13 +2704,7 @@
       "model": "Eos Lux",
       "mileage": 149000,
       "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126256769/968221240580-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126256769/afa88a1a90c8-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126256769/e9aa17b25d40-83.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126256769/35fe0c36e7c2-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126256769/2907f1e71203-89.jpg"
-      ],
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
