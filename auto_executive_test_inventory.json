@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T19:47:21.378507+00:00",
-  "count": 196,
+  "updated_at": "2026-12-10T02:21:54.604361+00:00",
+  "count": 186,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -329,40 +329,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6090/f01f063bced2-83.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6090/94a998967c40-78.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6090/0f9733600c1f-78.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6089",
-      "title": "2018 Cadillac Escalade",
-      "year": 2018,
-      "make": "Cadillac",
-      "model": "Escalade",
-      "mileage": 111942,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6089/ffec72a8951a-81.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6089/87a05263f8ba-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6089/9772495967f4-78.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6089/8045cd822aa7-79.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6089/9328bf19ee01-79.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6129",
-      "title": "2010 Cadillac SRX",
-      "year": 2010,
-      "make": "Cadillac",
-      "model": "SRX",
-      "mileage": 73011,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6129/2ec1acab1634-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6129/7dd365be4033-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6129/a31b6ba71c8b-79.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6129/35be77b39bf1-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6129/cf08e63ee79f-84.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -817,23 +783,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "ae-6114",
-      "title": "2014 Chrysler 300",
-      "year": 2014,
-      "make": "Chrysler",
-      "model": "300",
-      "mileage": 67762,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/f1971da180f8-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/b5e49fb6ff4f-80.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/e189fe32bda6-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/fc606d81baae-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/f72b8e304734-77.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-5951",
       "title": "2022 Chrysler 300",
       "year": 2022,
@@ -875,34 +824,6 @@
       "model": "Town and Country Touring",
       "mileage": 180000,
       "category": "Vans",
-      "photos": [],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6049",
-      "title": "2005 Dodge Grand Caravan",
-      "year": 2005,
-      "make": "Dodge",
-      "model": "Grand Caravan",
-      "mileage": 59136,
-      "category": "Vans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6049/cc062d7ddf9b-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6049/7198a78e68b4-80.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6049/bfb1ee0e7924-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6049/ba0caeacd8a7-81.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6049/661b71644946-84.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-134581068",
-      "title": "2016 Dodge Journey SXT",
-      "year": 2016,
-      "make": "Dodge",
-      "model": "Journey SXT",
-      "mileage": 210000,
-      "category": "SUVs",
       "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1044,6 +965,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/71132ba17bfd-78.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/c9e9a9c6eb6c-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/8acc36f73ed7-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-134716165",
+      "title": "2013 Ford F-150 Lariat",
+      "year": 2013,
+      "make": "Ford",
+      "model": "F-150 Lariat",
+      "mileage": 200000,
+      "category": "Trucks",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134716165/eba24f67a21a-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134716165/f5742aea61f8-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134716165/4fcb4d22bf4a-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134716165/58c9b9c80af1-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134716165/e01897760dd5-85.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1489,7 +1427,13 @@
       "model": "Genesis 3.8L V6",
       "mileage": 105000,
       "category": "Sedans",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133523865/70ea727a557c-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133523865/d6efee8688ea-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133523865/3e4699a0d650-75.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133523865/025914abf7b3-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133523865/06e03d294b68-83.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -1535,23 +1479,6 @@
       "mileage": 220000,
       "category": "Sedans",
       "photos": [],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6180",
-      "title": "2019 Infiniti QX80",
-      "year": 2019,
-      "make": "Infiniti",
-      "model": "QX80",
-      "mileage": 148293,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6180/271381d55bff-83.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6180/37e02b35a54e-80.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6180/4701df3df8c5-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6180/0de138aab103-81.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6180/c8ebe5e9935e-85.jpg"
-      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -1916,23 +1843,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "ae-6131",
-      "title": "2019 Kia Soul",
-      "year": 2019,
-      "make": "Kia",
-      "model": "Soul",
-      "mileage": 52179,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6131/8f85cd968e02-81.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6131/c91aff798467-80.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6131/4e5494b62ef2-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6131/1a10ed6758a2-84.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6131/265268bb026b-83.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-5914",
       "title": "2022 Kia Sportage",
       "year": 2022,
@@ -1997,23 +1907,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/bdb60e4d6129-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/c41271be5d53-88.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/b42a5efa9556-88.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6195",
-      "title": "2017 Mazda Mazda6",
-      "year": 2017,
-      "make": "Mazda",
-      "model": "Mazda6",
-      "mileage": 153667,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6195/5c71c4ccdaed-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6195/36abd2d36be4-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6195/642442bd87c9-77.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6195/985151903a6b-80.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6195/fa4f872b091e-81.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -2499,23 +2392,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "pab-133872137",
-      "title": "2002 Subaru Forester S",
-      "year": 2002,
-      "make": "Subaru",
-      "model": "Forester S",
-      "mileage": 160000,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133872137/b3410fbb5a6e-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133872137/28f1a34d0977-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133872137/1574bcdb50c1-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133872137/e3e7b62ec94c-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133872137/dfe493f61765-88.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "pab-124410188",
       "title": "2005 Subaru Outback 2.5i",
       "year": 2005,
@@ -2787,34 +2663,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6215/a2fc65f5b189-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6215/9ccc17f784eb-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6215/62560e006766-77.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6177",
-      "title": "2008 Toyota Tacoma",
-      "year": 2008,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "mileage": 197183,
-      "category": "Trucks",
-      "photos": [],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6176",
-      "title": "2009 Toyota Tacoma",
-      "year": 2009,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "mileage": 221997,
-      "category": "Trucks",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6176/a80882c231a7-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6176/d274c4ea878e-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6176/4e155877cc6e-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6176/ac103b16dadf-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6176/755175422357-78.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
