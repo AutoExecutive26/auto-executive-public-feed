@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:05:14.793254+00:00",
+  "updated_at": "2026-12-11T01:54:46.043053+00:00",
   "count": 185,
   "vehicles": [
     {
@@ -762,6 +762,17 @@
       "model": "Uplander LT",
       "mileage": 149000,
       "category": "Vans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-134758802",
+      "title": "2013 Chrysler 200 Limited",
+      "year": 2013,
+      "make": "Chrysler",
+      "model": "200 Limited",
+      "mileage": 145000,
+      "category": "Sedans",
       "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -2451,7 +2462,11 @@
       "mileage": 87471,
       "category": "Sedans",
       "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6234/e1e3961a33ee-82.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6234/f42a63bb0612-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6234/042f30955332-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6234/13571eb40f5f-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6234/ea385dce6e21-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6234/6906e0e23f50-88.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -2694,17 +2709,6 @@
       "photos": [
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/7b1c3fd4a4ff-82.jpg"
       ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-126256769",
-      "title": "2009 Volkswagen Eos Lux",
-      "year": 2009,
-      "make": "Volkswagen",
-      "model": "Eos Lux",
-      "mileage": 149000,
-      "category": "Sedans",
-      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
