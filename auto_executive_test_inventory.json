@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:54:46.043053+00:00",
+  "updated_at": "2026-12-11T08:30:56.767232+00:00",
   "count": 185,
   "vehicles": [
     {
@@ -89,10 +89,10 @@
     },
     {
       "id": "ae-6242",
-      "title": "2018 Audi A5",
+      "title": "2018 Audi A5 Sportback 2.0T quattro Premium Plus",
       "year": 2018,
       "make": "Audi",
-      "model": "A5",
+      "model": "A5 Sportback 2.0T quattro Premium Plus",
       "mileage": 76764,
       "category": "Sedans",
       "photos": [
@@ -663,19 +663,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "ae-6240",
-      "title": "2013 Chevrolet Silverado 1500",
-      "year": 2013,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "mileage": 66311,
-      "category": "Trucks",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6240/066ea50b2483-86.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-5937",
       "title": "2021 Chevrolet Silverado 1500",
       "year": 2021,
@@ -689,6 +676,19 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5937/be485902c4ae-78.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5937/e0a7957d2546-82.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5937/3ea822e2c15e-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6240",
+      "title": "2013 Chevrolet Silverado 1500 LTZ Crew Cab 5.3L V8",
+      "year": 2013,
+      "make": "Chevrolet",
+      "model": "Silverado 1500 LTZ Crew Cab 5.3L V8",
+      "mileage": 66311,
+      "category": "Trucks",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6240/066ea50b2483-86.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
