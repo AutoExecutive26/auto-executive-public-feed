@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T02:12:57.807077+00:00",
-  "count": 183,
+  "updated_at": "2026-12-12T07:54:10.762182+00:00",
+  "count": 185,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -316,6 +316,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "ae-6129",
+      "title": "2010 Cadillac SRX",
+      "year": 2010,
+      "make": "Cadillac",
+      "model": "SRX",
+      "mileage": 73011,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6129/2ec1acab1634-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6129/7dd365be4033-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6129/a31b6ba71c8b-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6129/35be77b39bf1-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6129/cf08e63ee79f-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "pab-130723875",
       "title": "2007 Cadillac SRX V6",
       "year": 2007,
@@ -391,23 +408,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "ae-6122",
-      "title": "2006 Chevrolet Cobalt",
-      "year": 2006,
-      "make": "Chevrolet",
-      "model": "Cobalt",
-      "mileage": 129796,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/eabdf15ddd37-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/41976662e451-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/c930be0568ea-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/666a7c3039de-77.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/a6c60aeceadc-83.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-6109",
       "title": "2006 Chevrolet Cobalt",
       "year": 2006,
@@ -421,6 +421,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/52d575b10c81-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/89fd162a8ca3-77.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/fa32473881fc-80.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6122",
+      "title": "2006 Chevrolet Cobalt",
+      "year": 2006,
+      "make": "Chevrolet",
+      "model": "Cobalt",
+      "mileage": 129796,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/eabdf15ddd37-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/41976662e451-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/c930be0568ea-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/666a7c3039de-77.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/a6c60aeceadc-83.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -2633,6 +2650,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6215/a2fc65f5b189-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6215/9ccc17f784eb-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6215/62560e006766-77.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6176",
+      "title": "2009 Toyota Tacoma",
+      "year": 2009,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "mileage": 221997,
+      "category": "Trucks",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6176/a80882c231a7-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6176/d274c4ea878e-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6176/4e155877cc6e-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6176/ac103b16dadf-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6176/755175422357-78.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
