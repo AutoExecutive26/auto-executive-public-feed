@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T08:30:56.767232+00:00",
-  "count": 185,
+  "updated_at": "2026-12-12T02:12:57.807077+00:00",
+  "count": 183,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -1786,23 +1786,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "pab-132242918",
-      "title": "2015 Kia Soul",
-      "year": 2015,
-      "make": "Kia",
-      "model": "Soul",
-      "mileage": 175000,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242918/a2bea9ba9fdb-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242918/21c90fd6a461-83.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242918/cd77e0bc21c8-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242918/f0810144f93a-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132242918/261aa7437996-83.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-5883",
       "title": "2017 Kia Soul",
       "year": 2017,
@@ -2068,17 +2051,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126553735/728a2592326b-79.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126553735/8c3c0dc9ca10-71.jpg"
       ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-130254326",
-      "title": "2013 Nissan Altima 2.5 SL",
-      "year": 2013,
-      "make": "Nissan",
-      "model": "Altima 2.5 SL",
-      "mileage": 159000,
-      "category": "Sedans",
-      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
