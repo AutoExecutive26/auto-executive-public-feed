@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T19:50:02.710890+00:00",
-  "count": 186,
+  "updated_at": "2026-12-13T02:01:38.672197+00:00",
+  "count": 185,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -466,23 +466,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6039/8347d3145713-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6039/e1c6b6aeae67-82.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6039/f2b27c1a5cb0-85.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-131751089",
-      "title": "2012 Chevrolet Cruze LT",
-      "year": 2012,
-      "make": "Chevrolet",
-      "model": "Cruze LT",
-      "mileage": 140000,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131751089/4f12f3a988f3-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131751089/d5903a6ec184-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131751089/8b5644ad293f-84.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131751089/54dc49514d8f-79.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131751089/2861b703f923-81.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
