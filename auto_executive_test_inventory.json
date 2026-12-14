@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T02:01:38.672197+00:00",
+  "updated_at": "2026-12-14T20:05:22.630626+00:00",
   "count": 185,
   "vehicles": [
     {
@@ -2706,14 +2706,18 @@
     },
     {
       "id": "ae-6232",
-      "title": "2019 Volkswagen Atlas",
+      "title": "2019 Volkswagen Atlas SEL Premium 4MOTION V6",
       "year": 2019,
       "make": "Volkswagen",
-      "model": "Atlas",
+      "model": "Atlas SEL Premium 4MOTION V6",
       "mileage": 122271,
       "category": "Sedans",
       "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/7b1c3fd4a4ff-82.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/3bc52bcae6f5-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/4b2cd2b8b8c5-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/6e896b90514e-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/2534993f6a59-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/6b171a653a53-83.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
