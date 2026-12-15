@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T20:05:22.630626+00:00",
-  "count": 185,
+  "updated_at": "2026-12-15T01:58:13.028966+00:00",
+  "count": 186,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -312,6 +312,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6090/f01f063bced2-83.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6090/94a998967c40-78.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6090/0f9733600c1f-78.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6089",
+      "title": "2018 Cadillac Escalade",
+      "year": 2018,
+      "make": "Cadillac",
+      "model": "Escalade",
+      "mileage": 111942,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6089/ffec72a8951a-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6089/87a05263f8ba-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6089/9772495967f4-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6089/8045cd822aa7-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6089/9328bf19ee01-79.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
