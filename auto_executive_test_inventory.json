@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:58:13.028966+00:00",
+  "updated_at": "2026-12-15T20:00:19.387846+00:00",
   "count": 186,
   "vehicles": [
     {
@@ -212,6 +212,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/9c2534b18460-83.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/ac807d740fdb-76.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/85d6d3f532bd-76.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-134950487",
+      "title": "2016 Buick Regal",
+      "year": 2016,
+      "make": "Buick",
+      "model": "Regal",
+      "mileage": 219000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134950487/afe5d7d5cf8d-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134950487/2c7072a37884-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134950487/5d354091dc4c-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134950487/9309fc74a0b5-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134950487/0e6bcfac3f8d-76.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -2735,23 +2752,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/6e896b90514e-83.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/2534993f6a59-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/6b171a653a53-83.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-133179890",
-      "title": "2004 Volkswagen Golf GLS",
-      "year": 2004,
-      "make": "Volkswagen",
-      "model": "Golf GLS",
-      "mileage": 149000,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133179890/5515e3484c1f-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133179890/762c75deca1a-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133179890/d1ada4cb4b8c-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133179890/855237828432-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133179890/393c1cb3c277-81.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
