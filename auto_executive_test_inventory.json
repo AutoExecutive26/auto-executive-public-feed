@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T07:38:26.006620+00:00",
-  "count": 187,
+  "updated_at": "2026-12-16T13:16:24.631924+00:00",
+  "count": 189,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -564,6 +564,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "ae-5936",
+      "title": "2013 Chevrolet Impala",
+      "year": 2013,
+      "make": "Chevrolet",
+      "model": "Impala",
+      "mileage": 138934,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5936/39ebabf8b874-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5936/67849db8ad37-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5936/2f694b4842c3-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5936/ef9dca7671be-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5936/e80fb6c45722-75.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "pab-127708891",
       "title": "2011 Chevrolet Impala LT",
       "year": 2011,
@@ -594,6 +611,20 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133833654/45ea8de0ffc8-78.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133833654/efdeffeb2b83-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133833654/0aaec67ae66a-82.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-3610",
+      "title": "1997 Chevrolet Impala Wagon – Classic Project / LS Swap Candidate",
+      "year": 1997,
+      "make": "Chevrolet",
+      "model": "Impala Wagon – Classic Project / LS Swap Candidate",
+      "mileage": null,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3610/64172d1ac2f8-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3610/0d88b2f05ccb-86.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
