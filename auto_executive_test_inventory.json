@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T20:00:19.387846+00:00",
-  "count": 186,
+  "updated_at": "2026-12-16T01:54:44.973045+00:00",
+  "count": 189,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -212,6 +212,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/9c2534b18460-83.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/ac807d740fdb-76.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/85d6d3f532bd-76.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6244",
+      "title": "2019 Buick Encore Preferred",
+      "year": 2019,
+      "make": "Buick",
+      "model": "Encore Preferred",
+      "mileage": 34461,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6244/383e8748b0d6-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6244/3f9c45e88def-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6244/a1840820a284-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6244/a9fa00665893-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6244/df76655d40e5-78.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -442,23 +459,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "ae-6122",
-      "title": "2006 Chevrolet Cobalt",
-      "year": 2006,
-      "make": "Chevrolet",
-      "model": "Cobalt",
-      "mileage": 129796,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/eabdf15ddd37-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/41976662e451-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/c930be0568ea-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/666a7c3039de-77.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/a6c60aeceadc-83.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-6109",
       "title": "2006 Chevrolet Cobalt",
       "year": 2006,
@@ -472,6 +472,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/52d575b10c81-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/89fd162a8ca3-77.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/fa32473881fc-80.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6122",
+      "title": "2006 Chevrolet Cobalt",
+      "year": 2006,
+      "make": "Chevrolet",
+      "model": "Cobalt",
+      "mileage": 129796,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/eabdf15ddd37-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/41976662e451-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/c930be0568ea-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/666a7c3039de-77.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/a6c60aeceadc-83.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -808,6 +825,23 @@
       "mileage": 145000,
       "category": "Sedans",
       "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6114",
+      "title": "2014 Chrysler 300",
+      "year": 2014,
+      "make": "Chrysler",
+      "model": "300",
+      "mileage": 67762,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/f1971da180f8-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/b5e49fb6ff4f-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/e189fe32bda6-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/fc606d81baae-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/f72b8e304734-77.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -2753,6 +2787,17 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/2534993f6a59-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6232/6b171a653a53-83.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6243",
+      "title": "2024 Volkswagen GTI",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "GTI",
+      "mileage": 35781,
+      "category": "Sedans",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
