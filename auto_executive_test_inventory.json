@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:00:09.211777+00:00",
+  "updated_at": "2026-12-17T07:12:21.209933+00:00",
   "count": 189,
   "vehicles": [
     {
@@ -2083,7 +2083,11 @@
       "mileage": 39377,
       "category": "Sedans",
       "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6239/f5b0f71f80df-78.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6239/984e584985fe-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6239/422b950d4b97-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6239/a6d1f8fd6319-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6239/f2e9e46398d3-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6239/a5085ff91768-89.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
