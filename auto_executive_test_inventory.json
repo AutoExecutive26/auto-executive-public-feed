@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:26:58.293085+00:00",
+  "updated_at": "2026-12-18T01:34:55.805213+00:00",
   "count": 188,
   "vehicles": [
     {
@@ -301,21 +301,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "ae-2913",
-      "title": "1984 Cadillac Eldorado Convertible & Hardtop – 2 Vehicle Project Package",
-      "year": 1984,
-      "make": "Cadillac",
-      "model": "Eldorado Convertible & Hardtop – 2 Vehicle Project Package",
-      "mileage": 97816,
-      "category": "Sports & Classics",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-2913/edfaab260cf6-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-2913/0961f6ba85d0-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-2913/182823885ca0-79.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-3488",
       "title": "1984 Cadillac Eldorado Hardtop – Classic Cadillac Project",
       "year": 1984,
@@ -325,10 +310,7 @@
       "category": "Sports & Classics",
       "photos": [
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3488/7458c242a3ad-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3488/da6342ede8a8-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3488/39a6a6491c0d-84.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3488/60b392d023b9-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3488/92ba8c208575-88.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-3488/39a6a6491c0d-84.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -426,7 +408,11 @@
       "mileage": 78211,
       "category": "Sports & Classics",
       "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/dc0f0357f092-84.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/eda965f6a506-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/e2eb801fb706-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/e21af140c8bc-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/6f6330dce6f3-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/e26f78386a2d-86.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -739,7 +725,11 @@
       "mileage": 66311,
       "category": "Trucks",
       "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6240/066ea50b2483-86.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6240/bbf5505ad751-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6240/18844172d2d7-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6240/635c0a4e79d4-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6240/2fae066ab8f9-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6240/780cb318b6fd-79.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1062,6 +1052,17 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134716165/58c9b9c80af1-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134716165/e01897760dd5-85.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-135078942",
+      "title": "2005 Ford F-150 XLT",
+      "year": 2005,
+      "make": "Ford",
+      "model": "F-150 XLT",
+      "mileage": 199000,
+      "category": "Trucks",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -2784,7 +2785,13 @@
       "model": "GTI",
       "mileage": 35781,
       "category": "Sedans",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6243/21acf739cab7-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6243/12a3359c7ef5-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6243/48cd839934b1-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6243/92c6ebd2cb31-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6243/5ffdf3d4e804-85.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
