@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T01:34:55.805213+00:00",
-  "count": 188,
+  "updated_at": "2026-12-18T19:00:22.233157+00:00",
+  "count": 190,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -2042,6 +2042,17 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "ae-6246",
+      "title": "2013 Mercedes-Benz S Class",
+      "year": 2013,
+      "make": "Mercedes-Benz",
+      "model": "S Class",
+      "mileage": 145974,
+      "category": "Sedans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-5531",
       "title": "1996 Mercury Cougar",
       "year": 1996,
@@ -2710,6 +2721,17 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "ae-6177",
+      "title": "2008 Toyota Tacoma",
+      "year": 2008,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "mileage": 197183,
+      "category": "Trucks",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6176",
       "title": "2009 Toyota Tacoma",
       "year": 2009,
@@ -2779,10 +2801,10 @@
     },
     {
       "id": "ae-6243",
-      "title": "2024 Volkswagen GTI",
+      "title": "2024 Volkswagen Golf GTI SE Leather 2.0T",
       "year": 2024,
       "make": "Volkswagen",
-      "model": "GTI",
+      "model": "Golf GTI SE Leather 2.0T",
       "mileage": 35781,
       "category": "Sedans",
       "photos": [
@@ -2925,10 +2947,10 @@
     },
     {
       "id": "ae-6238",
-      "title": "2019 Volvo XC60",
+      "title": "2019 Volvo XC60 T5 Momentum AWD",
       "year": 2019,
       "make": "Volvo",
-      "model": "XC60",
+      "model": "XC60 T5 Momentum AWD",
       "mileage": 94967,
       "category": "Sedans",
       "photos": [
