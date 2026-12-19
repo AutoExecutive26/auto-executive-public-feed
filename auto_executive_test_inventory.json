@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T01:24:17.558512+00:00",
-  "count": 194,
+  "updated_at": "2026-12-19T19:10:24.000549+00:00",
+  "count": 193,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -811,17 +811,6 @@
       "model": "Uplander LT",
       "mileage": 149000,
       "category": "Vans",
-      "photos": [],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-134758802",
-      "title": "2013 Chrysler 200 Limited",
-      "year": 2013,
-      "make": "Chrysler",
-      "model": "200 Limited",
-      "mileage": 145000,
-      "category": "Sedans",
       "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
