@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T19:00:22.233157+00:00",
-  "count": 190,
+  "updated_at": "2026-12-19T01:24:17.558512+00:00",
+  "count": 194,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -89,14 +89,18 @@
     },
     {
       "id": "ae-6242",
-      "title": "2018 Audi A5 Sportback 2.0T quattro Premium Plus",
+      "title": "2018 Audi A5 Sportback 2.0T quattro Premium Plus S-Line",
       "year": 2018,
       "make": "Audi",
-      "model": "A5 Sportback 2.0T quattro Premium Plus",
+      "model": "A5 Sportback 2.0T quattro Premium Plus S-Line",
       "mileage": 76764,
       "category": "Sedans",
       "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6242/1ce177af0296-83.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6242/5cb388d6147e-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6242/6072828c5013-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6242/de598bc4f7a4-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6242/d89ed98b9ae5-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6242/cacb7c2c28aa-81.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -126,7 +130,11 @@
       "mileage": 112191,
       "category": "SUVs",
       "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6241/9b7e3df0df6f-86.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6241/f1642fa603c1-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6241/9313516fd488-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6241/b70c6538b251-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6241/ade37a60ef5c-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6241/5d7d06a8c353-86.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -445,23 +453,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "ae-6122",
-      "title": "2006 Chevrolet Cobalt",
-      "year": 2006,
-      "make": "Chevrolet",
-      "model": "Cobalt",
-      "mileage": 129796,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/eabdf15ddd37-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/41976662e451-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/c930be0568ea-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/666a7c3039de-77.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/a6c60aeceadc-83.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-6109",
       "title": "2006 Chevrolet Cobalt",
       "year": 2006,
@@ -475,6 +466,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/52d575b10c81-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/89fd162a8ca3-77.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/fa32473881fc-80.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6122",
+      "title": "2006 Chevrolet Cobalt",
+      "year": 2006,
+      "make": "Chevrolet",
+      "model": "Cobalt",
+      "mileage": 129796,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/eabdf15ddd37-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/41976662e451-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/c930be0568ea-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/666a7c3039de-77.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/a6c60aeceadc-83.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1083,6 +1091,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-135112514",
+      "title": "2006 Ford F-250 Super Duty Lariat",
+      "year": 2006,
+      "make": "Ford",
+      "model": "F-250 Super Duty Lariat",
+      "mileage": 188000,
+      "category": "Trucks",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135112514/5b39f0602b0a-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135112514/beca96f526d3-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135112514/42dc32ada740-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135112514/119cfbaf954d-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135112514/26cc4307df88-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6170",
       "title": "2003 Ford F150",
       "year": 2003,
@@ -1192,6 +1217,17 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134129206/68c9666a6f51-88.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134129206/ce3412d07c61-88.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6223",
+      "title": "2015 Ford Mustang",
+      "year": 2015,
+      "make": "Ford",
+      "model": "Mustang",
+      "mileage": 143011,
+      "category": "Sports & Classics",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -1923,6 +1959,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-135112469",
+      "title": "2013 Land Rover LR2 HSE",
+      "year": 2013,
+      "make": "Land Rover",
+      "model": "LR2 HSE",
+      "mileage": 130000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135112469/51de0196a3b5-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135112469/05d63a4c513a-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135112469/078d09bda821-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135112469/6a912ba4c41a-71.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135112469/cc14923b6b76-75.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6063",
       "title": "2013 Lexus GX 460 4WD",
       "year": 2013,
@@ -1988,6 +2041,17 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5975/77dde3f14939-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5975/910e0bc54eab-86.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-135114688",
+      "title": "2014 Mercedes-Benz C-Class C 250",
+      "year": 2014,
+      "make": "Mercedes-Benz",
+      "model": "C-Class C 250",
+      "mileage": 218000,
+      "category": "Sedans",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
