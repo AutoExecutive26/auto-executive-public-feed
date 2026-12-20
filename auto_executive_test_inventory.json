@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T19:10:24.000549+00:00",
-  "count": 193,
+  "updated_at": "2026-12-20T05:20:12.919781+00:00",
+  "count": 191,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -416,10 +416,10 @@
       "mileage": 78211,
       "category": "Sports & Classics",
       "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/234b86d424b4-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/2cc033df7fc3-84.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/eda965f6a506-87.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/e2eb801fb706-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/e21af140c8bc-79.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/6f6330dce6f3-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6235/e26f78386a2d-86.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
@@ -1210,13 +1210,19 @@
     },
     {
       "id": "ae-6223",
-      "title": "2015 Ford Mustang",
+      "title": "2015 Ford Mustang Coupe",
       "year": 2015,
       "make": "Ford",
-      "model": "Mustang",
+      "model": "Mustang Coupe",
       "mileage": 143011,
       "category": "Sports & Classics",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6223/b4e5364f1044-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6223/6988312b53f3-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6223/8ad39fad6d5c-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6223/2cff38c97cff-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6223/a3dac2d55e1a-80.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -1475,7 +1481,11 @@
       "mileage": 171577,
       "category": "Sedans",
       "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6236/309be3b53983-83.jpg"
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6236/4a5a922034d3-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6236/a5fdd235e586-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6236/024ea1ab7ea3-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6236/a11468a78d54-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6236/284cb3c18e65-84.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1999,23 +2009,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "pab-132562398",
-      "title": "2008 Mazda MAZDA3 i Sport",
-      "year": 2008,
-      "make": "Mazda",
-      "model": "MAZDA3 i Sport",
-      "mileage": 160000,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/8ebd5f65944b-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/075824382a77-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/bdb60e4d6129-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/c41271be5d53-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132562398/b42a5efa9556-88.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-5975",
       "title": "1980 MERCEDES-BENZ 450 SL",
       "year": 1980,
@@ -2096,13 +2089,19 @@
     },
     {
       "id": "ae-6246",
-      "title": "2013 Mercedes-Benz S Class",
+      "title": "2013 Mercedes-Benz S550",
       "year": 2013,
       "make": "Mercedes-Benz",
-      "model": "S Class",
+      "model": "S550",
       "mileage": 145974,
       "category": "Sedans",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6246/2a8ff2c49f74-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6246/46c80a5c1c39-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6246/d107f70348c5-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6246/482f09d16c61-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6246/9235bfc248b2-84.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -2463,23 +2462,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5547/ab5139a75660-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5547/c9cd41b4dde7-78.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5547/189a6fd26fb8-80.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-129040525",
-      "title": "2006 Saturn Vue",
-      "year": 2006,
-      "make": "Saturn",
-      "model": "Vue",
-      "mileage": 190000,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129040525/29425febb374-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129040525/31fc36df674a-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129040525/99fae3273394-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129040525/8f4f5905f686-81.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-129040525/ef838c1db62e-76.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
