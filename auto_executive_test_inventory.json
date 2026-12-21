@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T05:20:12.919781+00:00",
-  "count": 191,
+  "updated_at": "2026-12-21T15:38:31.040950+00:00",
+  "count": 190,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -2899,23 +2899,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998477/2bd33e82a2e8-81.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998477/e1908fae0018-84.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133998477/26b7913cca10-86.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6095",
-      "title": "2012 Volkswagen Passat S 2.5L – Great Condition!",
-      "year": 2012,
-      "make": "Volkswagen",
-      "model": "Passat S 2.5L – Great Condition!",
-      "mileage": 105901,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6095/57c12ac638b9-83.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6095/51488ee82e8a-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6095/aacf9a81b247-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6095/91b9f1e86935-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6095/c0b1ce4311f1-89.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
