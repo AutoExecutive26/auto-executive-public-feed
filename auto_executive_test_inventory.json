@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T01:10:00.074734+00:00",
-  "count": 187,
+  "updated_at": "2026-12-22T23:38:47.456978+00:00",
+  "count": 188,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -811,6 +811,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5951/b4d57394e003-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5951/71317271c66a-78.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5951/710662906310-79.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-135203102",
+      "title": "2006 Chrysler 300 Touring",
+      "year": 2006,
+      "make": "Chrysler",
+      "model": "300 Touring",
+      "mileage": 204000,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135203102/f7277b22fb77-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135203102/d59e53369d0b-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135203102/d54a56b2d9b0-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135203102/a7171fe51514-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135203102/679bb761ab96-84.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
