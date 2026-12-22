@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T15:38:31.040950+00:00",
-  "count": 190,
+  "updated_at": "2026-12-22T01:10:00.074734+00:00",
+  "count": 187,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -237,23 +237,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6244/a1840820a284-79.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6244/a9fa00665893-86.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6244/df76655d40e5-78.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-134950487",
-      "title": "2016 Buick Regal",
-      "year": 2016,
-      "make": "Buick",
-      "model": "Regal",
-      "mileage": 219000,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134950487/afe5d7d5cf8d-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134950487/2c7072a37884-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134950487/5d354091dc4c-83.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134950487/9309fc74a0b5-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134950487/0e6bcfac3f8d-76.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -554,23 +537,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6162/6c52e67bc02d-87.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6162/fc10157e2f24-78.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6162/6f1957369077-79.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-5936",
-      "title": "2013 Chevrolet Impala",
-      "year": 2013,
-      "make": "Chevrolet",
-      "model": "Impala",
-      "mileage": 138934,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5936/39ebabf8b874-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5936/67849db8ad37-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5936/2f694b4842c3-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5936/ef9dca7671be-84.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5936/e80fb6c45722-75.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -987,17 +953,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125403200/5e34789dc8c3-82.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125403200/fbb8be499e5a-84.jpg"
       ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-123489059",
-      "title": "2016 Ford Escape SE",
-      "year": 2016,
-      "make": "Ford",
-      "model": "Escape SE",
-      "mileage": null,
-      "category": "SUVs",
-      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
