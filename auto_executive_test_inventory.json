@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T23:04:07.811467+00:00",
-  "count": 187,
+  "updated_at": "2026-12-24T06:09:35.702697+00:00",
+  "count": 186,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -969,23 +969,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125068020/9f96e39d33d8-83.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125068020/7c936370cb11-74.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125068020/d1b693d0f65b-77.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-126070088",
-      "title": "2007 Ford Explorer XLT",
-      "year": 2007,
-      "make": "Ford",
-      "model": "Explorer XLT",
-      "mileage": 210000,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/877220a7d4b6-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/180af96a64fb-77.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/71132ba17bfd-78.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/c9e9a9c6eb6c-80.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126070088/8acc36f73ed7-84.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
