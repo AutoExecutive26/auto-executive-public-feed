@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T13:14:25.013953+00:00",
-  "count": 186,
+  "updated_at": "2026-12-26T22:24:43.484469+00:00",
+  "count": 184,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -203,23 +203,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6044/9c6c72183881-83.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6044/398a571d7385-84.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6044/befccfb78480-85.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-133057139",
-      "title": "2012 Buick Enclave Premium",
-      "year": 2012,
-      "make": "Buick",
-      "model": "Enclave Premium",
-      "mileage": 189000,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/ad613d03704f-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/23c8bdd2f8e6-84.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/9c2534b18460-83.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/ac807d740fdb-76.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133057139/85d6d3f532bd-76.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1532,23 +1515,6 @@
       "mileage": 220000,
       "category": "Sedans",
       "photos": [],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-132169578",
-      "title": "2005 Isuzu Ascender LS 5 Passenger",
-      "year": 2005,
-      "make": "Isuzu",
-      "model": "Ascender LS 5 Passenger",
-      "mileage": 189000,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132169578/db8e6910f46a-84.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132169578/a3ca2a015518-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132169578/b2406a0fa6e4-75.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132169578/db5886493d37-78.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132169578/ebda710476d8-79.jpg"
-      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
