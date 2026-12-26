@@ -13,8 +13,20 @@ def get(u):
     except Exception as e:
         print("ERROR", u, e); return None
 
-r = get(BASE + "/inventory")
-print("inventory ->", r.status_code if r else None)
+# Try a few addresses and show the status code of each (a 403 = blocked).
+r = None
+for path in ["/inventory/", "/inventory", ""]:
+    rr = get(BASE + path)
+    if rr is None:
+        continue
+    print(f"{BASE + path} -> HTTP {rr.status_code} | server: {rr.headers.get('Server')} | {len(rr.text)} chars")
+    if rr.status_code != 200:
+        print("   reply starts:", " ".join(rr.text[:200].split()))
+    elif r is None and path != "":
+        r = rr
+if r is None:
+    print("\nNo inventory page loaded - stopping here.")
+    raise SystemExit(0)
 t = r.text
 soup = BeautifulSoup(t, "html.parser")
 
