@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:17:13.746825+00:00",
+  "updated_at": "2026-12-26T13:14:25.013953+00:00",
   "count": 186,
   "vehicles": [
     {
@@ -990,17 +990,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "pab-135078942",
-      "title": "2005 Ford F-150 XLT",
-      "year": 2005,
-      "make": "Ford",
-      "model": "F-150 XLT",
-      "mileage": 199000,
-      "category": "Trucks",
-      "photos": [],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "pab-131757852",
       "title": "2005 Ford F-150 XLT",
       "year": 2005,
@@ -1015,6 +1004,17 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131757852/f99a501a47fa-67.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131757852/2758373d600a-67.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-135078942",
+      "title": "2005 Ford F-150 XLT",
+      "year": 2005,
+      "make": "Ford",
+      "model": "F-150 XLT",
+      "mileage": 199000,
+      "category": "Trucks",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
