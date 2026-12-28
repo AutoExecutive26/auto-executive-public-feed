@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T06:04:33.945039+00:00",
-  "count": 184,
+  "updated_at": "2026-12-28T16:34:32.491772+00:00",
+  "count": 180,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -33,23 +33,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6224/55e1543687db-87.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6224/dde793925a78-88.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6224/3a0377bcd1c7-78.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-5949",
-      "title": "2010 Audi A4",
-      "year": 2010,
-      "make": "Audi",
-      "model": "A4",
-      "mileage": 107857,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5949/3f758eb4d70a-84.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5949/65c02b3bea30-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5949/130344db078c-79.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5949/bb894c3ae877-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5949/2962910f7cc8-78.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -744,23 +727,6 @@
       "mileage": 149000,
       "category": "Vans",
       "photos": [],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6114",
-      "title": "2014 Chrysler 300",
-      "year": 2014,
-      "make": "Chrysler",
-      "model": "300",
-      "mileage": 67762,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/f1971da180f8-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/b5e49fb6ff4f-80.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/e189fe32bda6-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/fc606d81baae-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6114/f72b8e304734-77.jpg"
-      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -1800,17 +1766,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "ae-6186",
-      "title": "2010 Kia Soul",
-      "year": 2010,
-      "make": "Kia",
-      "model": "Soul",
-      "mileage": 93621,
-      "category": "SUVs",
-      "photos": [],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-5883",
       "title": "2017 Kia Soul",
       "year": 2017,
@@ -2657,17 +2612,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6215/9ccc17f784eb-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6215/62560e006766-77.jpg"
       ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6177",
-      "title": "2008 Toyota Tacoma",
-      "year": 2008,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "mileage": 197183,
-      "category": "Trucks",
-      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
