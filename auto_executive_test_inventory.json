@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T16:34:32.491772+00:00",
-  "count": 180,
+  "updated_at": "2026-12-30T00:11:06.850625+00:00",
+  "count": 183,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -402,23 +402,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "ae-6122",
-      "title": "2006 Chevrolet Cobalt",
-      "year": 2006,
-      "make": "Chevrolet",
-      "model": "Cobalt",
-      "mileage": 129796,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/eabdf15ddd37-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/41976662e451-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/c930be0568ea-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/666a7c3039de-77.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/a6c60aeceadc-83.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "ae-6109",
       "title": "2006 Chevrolet Cobalt",
       "year": 2006,
@@ -432,6 +415,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/52d575b10c81-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/89fd162a8ca3-77.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/fa32473881fc-80.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6122",
+      "title": "2006 Chevrolet Cobalt",
+      "year": 2006,
+      "make": "Chevrolet",
+      "model": "Cobalt",
+      "mileage": 129796,
+      "category": "Sedans",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/eabdf15ddd37-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/41976662e451-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/c930be0568ea-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/666a7c3039de-77.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/a6c60aeceadc-83.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1250,6 +1250,17 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126264853/2e4bcc525872-85.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126264853/696d2c159541-77.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6198",
+      "title": "2019 Honda CR-V",
+      "year": 2019,
+      "make": "Honda",
+      "model": "CR-V",
+      "mileage": 122801,
+      "category": "SUVs",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -2083,6 +2094,17 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-135365123",
+      "title": "2012 Nissan Maxima 3.5 SV",
+      "year": 2012,
+      "make": "Nissan",
+      "model": "Maxima 3.5 SV",
+      "mileage": 165000,
+      "category": "Sedans",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "pab-134495603",
       "title": "2007 Nissan Murano SL",
       "year": 2007,
@@ -2158,6 +2180,17 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5993/f79b67ebf7d6-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5993/a72bcebb121e-83.jpg"
       ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-135365747",
+      "title": "2010 Nissan Rogue SL",
+      "year": 2010,
+      "make": "Nissan",
+      "model": "Rogue SL",
+      "mileage": 180000,
+      "category": "SUVs",
+      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
