@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T00:11:06.850625+00:00",
-  "count": 183,
+  "updated_at": "2026-12-30T06:09:17.257678+00:00",
+  "count": 184,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -1294,6 +1294,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6086/4a66225d4590-87.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6086/67d64f797e42-88.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6086/2dfb010e5ce3-83.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "ae-6233",
+      "title": "2006 Honda CR-V – Reliable & Versatile SUV",
+      "year": 2006,
+      "make": "Honda",
+      "model": "CR-V – Reliable & Versatile SUV",
+      "mileage": 139301,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6233/2dd7a6ca78b3-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6233/8ab6a5e0ffda-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6233/d42cb0ef7c9f-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6233/b69d0b652a3c-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6233/ce6bc3610fc3-86.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
