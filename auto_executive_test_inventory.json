@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T14:45:04.405170+00:00",
-  "count": 184,
+  "updated_at": "2026-12-31T00:00:21.221485+00:00",
+  "count": 183,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -507,23 +507,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "pab-127708891",
-      "title": "2011 Chevrolet Impala LT",
-      "year": 2011,
-      "make": "Chevrolet",
-      "model": "Impala LT",
-      "mileage": 158000,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127708891/a9359efe2baf-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127708891/89c63fbe9303-81.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127708891/5998bf3d14c9-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127708891/4a0bc36de921-84.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-127708891/b345fe3cf62b-85.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "pab-133833654",
       "title": "2007 Chevrolet Impala LTZ",
       "year": 2007,
@@ -708,6 +691,17 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-135399428",
+      "title": "2007 Chevrolet Suburban LTZ",
+      "year": 2007,
+      "make": "Chevrolet",
+      "model": "Suburban LTZ",
+      "mileage": 280000,
+      "category": "SUVs",
+      "photos": [],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "pab-133469160",
       "title": "2008 Chevrolet Tahoe LTZ",
       "year": 2008,
@@ -874,17 +868,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125121741/17441c1cad0e-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-125121741/5de44d7673ea-75.jpg"
       ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-117569346",
-      "title": "2008 Ford Edge SEL",
-      "year": 2008,
-      "make": "Ford",
-      "model": "Edge SEL",
-      "mileage": 190000,
-      "category": "Sedans",
-      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
