@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:56:01.239945+00:00",
+  "updated_at": "2026-12-31T23:49:41.607120+00:00",
   "count": 183,
   "vehicles": [
     {
@@ -415,23 +415,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/52d575b10c81-89.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/89fd162a8ca3-77.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6109/fa32473881fc-80.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "ae-6122",
-      "title": "2006 Chevrolet Cobalt",
-      "year": 2006,
-      "make": "Chevrolet",
-      "model": "Cobalt",
-      "mileage": 129796,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/eabdf15ddd37-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/41976662e451-86.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/c930be0568ea-89.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/666a7c3039de-77.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-6122/a6c60aeceadc-83.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
@@ -1400,6 +1383,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-135447490",
+      "title": "2015 Honda Pilot Touring",
+      "year": 2015,
+      "make": "Honda",
+      "model": "Pilot Touring",
+      "mileage": 199000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135447490/1bc63bd8a36a-89.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135447490/36cb8af524c8-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135447490/424aed022b12-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135447490/b6ddd8b2e234-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135447490/54120596983b-78.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "ae-6236",
       "title": "2009 Hummer H3T Luxury 4WD – Rare Crew Cab Pickup – Extensive Service History!",
       "year": 2009,
@@ -1834,7 +1834,7 @@
       "year": 2018,
       "make": "Kia",
       "model": "Soul",
-      "mileage": 99570,
+      "mileage": 99579,
       "category": "SUVs",
       "photos": [
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/ae-5941/be1f927dacba-85.jpg",
