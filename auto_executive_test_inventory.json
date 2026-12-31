@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:00:21.221485+00:00",
+  "updated_at": "2026-12-31T06:40:33.331748+00:00",
   "count": 183,
   "vehicles": [
     {
@@ -443,7 +443,13 @@
       "model": "Cobalt LT",
       "mileage": 90000,
       "category": "Sedans",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133482658/4162aa5d3ff4-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133482658/b17bd2c66028-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133482658/0c114176281e-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133482658/b6cc40b37ad8-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133482658/30648a906f90-72.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -782,7 +788,13 @@
       "model": "Town and Country Touring",
       "mileage": 180000,
       "category": "Vans",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134189910/d89a603649fe-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134189910/098a09a0ad12-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134189910/a3f6a21c0ee8-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134189910/98ea0fd4034a-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134189910/2ffe795bf2f0-73.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -922,6 +934,23 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
+      "id": "pab-135078942",
+      "title": "2005 Ford F-150 XLT",
+      "year": 2005,
+      "make": "Ford",
+      "model": "F-150 XLT",
+      "mileage": 199000,
+      "category": "Trucks",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135078942/d3f68e2c5add-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135078942/17c0b1ce7edf-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135078942/b44f6390f286-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135078942/85242231db75-81.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135078942/1d094928c25c-84.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
       "id": "pab-131757852",
       "title": "2005 Ford F-150 XLT",
       "year": 2005,
@@ -936,17 +965,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131757852/f99a501a47fa-67.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131757852/2758373d600a-67.jpg"
       ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-135078942",
-      "title": "2005 Ford F-150 XLT",
-      "year": 2005,
-      "make": "Ford",
-      "model": "F-150 XLT",
-      "mileage": 199000,
-      "category": "Trucks",
-      "photos": [],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -1154,7 +1172,13 @@
       "model": "Terrain SLE-1",
       "mileage": 189000,
       "category": "SUVs",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130645413/c5c3783d7361-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130645413/474c4d848e95-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130645413/7f09326a6f9d-76.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130645413/5c44d43755b6-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-130645413/692f30db1e6b-83.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -1215,7 +1239,12 @@
       "model": "Civic LX",
       "mileage": 190000,
       "category": "Sedans",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133469677/9118f881a616-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133469677/ca91760634d9-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133469677/78980c4fdf8f-86.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-133469677/5df8e48ae8f2-83.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -1395,7 +1424,13 @@
       "model": "Elantra GLS",
       "mileage": 189000,
       "category": "Sedans",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134616311/b2bb1be57f05-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134616311/901082b30436-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134616311/8884b3128f70-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134616311/85359834118d-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134616311/02a1083feb31-68.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -2134,7 +2169,13 @@
       "model": "Pathfinder LE",
       "mileage": 259000,
       "category": "SUVs",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122759654/013b59dc9036-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122759654/0c1f41651a8f-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122759654/7c7967800d9e-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122759654/332785bb929b-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122759654/0bd04a722890-80.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -2162,7 +2203,13 @@
       "model": "Quest 3.5 S",
       "mileage": 198000,
       "category": "Vans",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134496068/d6bd0fe9be2d-80.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134496068/e60640028805-77.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134496068/60181e1c25c8-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134496068/f279c8a042ed-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-134496068/8787c3efd5c8-74.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -2190,7 +2237,12 @@
       "model": "Rogue SL",
       "mileage": 180000,
       "category": "SUVs",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135365747/8b5794e8aa28-83.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135365747/b045cf25226a-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135365747/a3ee67e86b38-78.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-135365747/750ba5de0c5f-80.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
@@ -2791,7 +2843,13 @@
       "model": "Passat SE",
       "mileage": 170000,
       "category": "Sedans",
-      "photos": [],
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131347199/b770df79adb1-84.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131347199/8d41bbd9f468-85.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131347199/91989886961a-79.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131347199/5b0d9b9556d1-70.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-131347199/140664a12775-67.jpg"
+      ],
       "pricing_label": "CALL FOR PRICING"
     },
     {
