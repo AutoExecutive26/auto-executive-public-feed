@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:40:33.331748+00:00",
+  "updated_at": "2026-12-31T14:56:01.239945+00:00",
   "count": 183,
   "vehicles": [
     {
@@ -1637,23 +1637,6 @@
       "pricing_label": "CALL FOR PRICING"
     },
     {
-      "id": "pab-122694778",
-      "title": "2007 Jeep Patriot Limited",
-      "year": 2007,
-      "make": "Jeep",
-      "model": "Patriot Limited",
-      "mileage": 126000,
-      "category": "SUVs",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/0e47d38ad354-88.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/c68903b9de5a-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/d4eecf98c77e-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/cf082862146e-82.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/a17c6c353d5e-86.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
       "id": "pab-118662706",
       "title": "2007 Jeep Patriot Limited",
       "year": 2007,
@@ -1667,6 +1650,23 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118662706/e250ef17dbe1-88.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118662706/3de54b07d53d-81.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-118662706/cae300bbef0f-85.jpg"
+      ],
+      "pricing_label": "CALL FOR PRICING"
+    },
+    {
+      "id": "pab-122694778",
+      "title": "2007 Jeep Patriot Limited",
+      "year": 2007,
+      "make": "Jeep",
+      "model": "Patriot Limited",
+      "mileage": 126000,
+      "category": "SUVs",
+      "photos": [
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/0e47d38ad354-88.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/c68903b9de5a-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/d4eecf98c77e-87.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/cf082862146e-82.jpg",
+        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-122694778/a17c6c353d5e-86.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
