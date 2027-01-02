@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T23:49:41.607120+00:00",
-  "count": 183,
+  "updated_at": "2027-01-02T06:30:09.054960+00:00",
+  "count": 182,
   "vehicles": [
     {
       "id": "pab-124630311",
@@ -1729,23 +1729,6 @@
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126854797/7ea5dee9bb03-81.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126854797/ae7d5ffaf588-80.jpg",
         "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-126854797/9e92c97f39fe-81.jpg"
-      ],
-      "pricing_label": "CALL FOR PRICING"
-    },
-    {
-      "id": "pab-132730261",
-      "title": "2013 Kia Optima Hybrid EX",
-      "year": 2013,
-      "make": "Kia",
-      "model": "Optima Hybrid EX",
-      "mileage": 109000,
-      "category": "Sedans",
-      "photos": [
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132730261/103193cc92b9-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132730261/e1e5800325a6-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132730261/e56fe2590f6a-85.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132730261/6e9f49f6c904-87.jpg",
-        "https://raw.githubusercontent.com/AutoExecutive26/auto-executive-public-feed/main/photos/pab-132730261/d4f9e9981d86-82.jpg"
       ],
       "pricing_label": "CALL FOR PRICING"
     },
